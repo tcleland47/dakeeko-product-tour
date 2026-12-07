@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="dakeeko-app-origin" content="https://compliance.dakeeko.com">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Browse Dakeeko’s captioned product tour by workflow and framework. Find a task, watch it, and open the same section in your workspace.">
+  <title>Dakeeko Product Tour</title>
+  <link rel="stylesheet" href="tour.css?v=aa25a63f77f0e06d">
+  <script defer src="catalog.js?v=e450076382b7df98"></script>
+  <script defer src="media-revisions.js?v=133d23649791720e"></script>
+  <script defer src="offline-captions.js?v=288d66b1c5ab6b14"></script>
+  <script defer src="player.js?v=3ba93297dcc521e7"></script>
+</head>
+<body>
+  <a class="skip" href="#lesson-content">Skip to lesson</a>
+  <header class="top"><div class="top-inner"><a class="brand" href="https://www.dakeeko.com"><img src="dakeeko-logo.png" width="1600" height="440" alt="Dakeeko"></a><span>Product tour</span><a class="launch" href="https://compliance.dakeeko.com/">Open Dakeeko <span aria-hidden="true">↗</span></a></div></header>
+  <main class="layout">
+    <aside aria-label="Tour directory">
+      <div class="directory-head"><h2>Tour directory</h2><button id="directory-toggle" type="button" aria-controls="directory-body" aria-expanded="true">Hide chapters</button></div>
+      <div id="directory-body"><label for="tour-search">Find a feature</label><input id="tour-search" type="search" placeholder="Try Session Lock or audit requests"><p id="matches" aria-live="polite"></p><nav id="chapters" aria-label="Chapters and lessons"></nav></div>
+    </aside>
+    <article id="lesson-content" tabindex="-1">
+      <div class="overview"><span id="chapter-name"></span><span id="version"></span></div>
+      <h1 id="lesson-title">Dakeeko product tour</h1><p id="lesson-path"></p>
+      <video id="player" controls playsinline preload="metadata" aria-label="Lesson video"></video>
+      <p id="player-status" aria-live="polite"></p>
+      <div class="playback"><button class="primary" type="button" id="watch-all">Watch the full tour</button><button type="button" id="previous">← Previous</button><button type="button" id="next">Next →</button></div>
+      <section class="instructions"><h2>Follow along</h2><ol id="steps"></ol></section>
+      <div class="actions"><a id="open-feature" class="primary" href="/">Open in Dakeeko ↗</a><button id="copy-link" type="button">Copy lesson link</button><a id="download" download>Download video</a></div>
+      <p id="link-status" role="status"></p>
+    </article>
+  </main>
+  <noscript>Enable JavaScript to choose a chapter and read its walkthrough.</noscript>
+</body>
+</html>

@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select PCI DSS preparation.
+
+
+00:00:02.650 --> 00:00:06.170
+Select PCI DSS preparation in Frameworks.
+
+00:00:06.316 --> 00:00:12.289
+Use the workspace to organize your payment environment, responsible
+parties, and supporting evidence.
+
+00:00:12.435 --> 00:00:14.312
+Begin with a single payment channel.
+
+00:00:14.983 --> 00:00:16.839
+Open Payment channels and scope.
+
+00:00:16.985 --> 00:00:23.449
+Describe how the payment flows, which systems participate, and
+where a service provider takes responsibility.
+
+00:00:23.595 --> 00:00:27.840
+Use a process description and keep payment card numbers out of the
+workspace.
+
+00:00:28.483 --> 00:00:30.425
+Open Provider responsibilities.
+
+00:00:30.571 --> 00:00:36.992
+Identify which activities the provider performs, which your
+organization performs, and where you share the work.
+
+00:00:37.138 --> 00:00:41.148
+Record the source you used to verify the division of
+responsibilities.
+
+00:00:41.817 --> 00:00:43.779
+Open Testing and scan evidence.
+
+00:00:43.925 --> 00:00:47.744
+Review the test date, its scope, and the follow-up on any findings.
+
+00:00:47.890 --> 00:00:52.860
+Link the supporting record and track outstanding work for the next
+review with your assessor.

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Intune policies.
+
+
+00:00:05.000 --> 00:00:08.456
+Choose an approved template and the target client workspaces.
+
+00:00:08.610 --> 00:00:13.837
+Compare the target tenant, pilot group, current settings and
+exclusions for each customer.
+
+00:00:13.991 --> 00:00:16.935
+Review conflicts and missing permissions individually.
+
+00:00:17.089 --> 00:00:24.278
+Approve the reviewed targets, then open each tenant’s run result and
+device reporting before progressing to another group.

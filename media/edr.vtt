@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+
+00:00:02.600 --> 00:00:07.677
+Open Connect an evidence source and choose the supported provider or
+custom event format.
+
+00:00:07.832 --> 00:00:12.312
+Keep the source bound to the intended workspace and verify a test
+delivery.
+
+00:00:12.466 --> 00:00:17.714
+Review CrowdStrike, SentinelOne or another configured source in its
+available workflow.
+
+00:00:17.868 --> 00:00:23.692
+For Jamf or Intune configuration comparisons, check the baseline and
+affected devices.
+
+00:00:23.846 --> 00:00:27.878
+Inspect the received event and its mapped observation in the review
+queue.
+
+00:00:28.032 --> 00:00:31.339
+A delivery alone does not determine a control’s status.

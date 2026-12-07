@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Intune policies.
+
+
+00:00:05.000 --> 00:00:09.565
+Open the drift finding for the same policy and continue to its live
+target.
+
+00:00:09.720 --> 00:00:17.229
+Verify the current 600-second setting, the proposed 900-second value,
+the tenant and the assignment scope.
+
+00:00:17.383 --> 00:00:21.927
+Record the reason, prepare the exact review and obtain the required
+approval.
+
+00:00:22.081 --> 00:00:25.601
+Run the approved change once and inspect the recorded result.
+
+00:00:25.755 --> 00:00:29.617
+If the result is uncertain, re-read the policy before retrying.

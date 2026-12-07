@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Microsoft Sentinel setup guide.
+
+
+00:00:05.000 --> 00:00:08.627
+Confirm the cloud, subscription and Log Analytics workspace.
+
+00:00:08.781 --> 00:00:13.837
+Check the reader connection and the last successful collection for
+each expected source.
+
+00:00:13.991 --> 00:00:17.362
+Review the source coverage before enabling scheduled reads.
+
+00:00:17.516 --> 00:00:21.825
+A writer has separately scoped credentials and approved action
+categories.
+
+00:00:21.979 --> 00:00:26.097
+In Actions, inspect the exact proposed change and approval state.
+
+00:00:26.251 --> 00:00:30.624
+Verify the Microsoft result and collection history after execution.

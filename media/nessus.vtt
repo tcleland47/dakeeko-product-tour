@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Nessus Vulnerability Scanner setup guide.
+
+
+00:00:05.000 --> 00:00:06.813
+Select Review device findings.
+
+00:00:06.968 --> 00:00:12.344
+Choose the affected device and finding, then review the original scan
+timing and coverage.
+
+00:00:12.498 --> 00:00:15.420
+Link or create an Autotask ticket where configured.
+
+00:00:15.574 --> 00:00:19.649
+After the fix, compare a later completed scan for the same device.
+
+00:00:19.803 --> 00:00:25.051
+Record the evidence of clearance or leave the review pending if the
+rescan lacks coverage.

@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Current policies.
+
+
+00:00:05.000 --> 00:00:11.315
+In the worked example, the client approved a 900-second inactivity
+limit for its Windows session lock.
+
+00:00:11.469 --> 00:00:13.666
+The current read shows 600 seconds.
+
+00:00:13.820 --> 00:00:19.751
+Confirm the tenant, policy identifier and approved baseline version
+before comparing values.
+
+00:00:19.905 --> 00:00:22.998
+Open the assignments and affected-device information.
+
+00:00:23.153 --> 00:00:27.611
+An unassigned lab policy can demonstrate a configuration correction.
+
+00:00:27.766 --> 00:00:31.947
+Device enforcement requires separate assignment and device evidence.

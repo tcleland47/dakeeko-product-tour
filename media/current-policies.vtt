@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Current policies.
+
+
+00:00:05.000 --> 00:00:08.541
+Open Current policies and select Refresh beside the heading.
+
+00:00:08.696 --> 00:00:14.050
+Check the workspace, tenant, cloud and collection time, then inspect
+Collection coverage.
+
+00:00:14.204 --> 00:00:17.276
+Search by policy name, setting or control ID.
+
+00:00:17.430 --> 00:00:24.769
+Open a policy to compare its configured value with the approved
+baseline and see its included or excluded assignments.
+
+00:00:24.923 --> 00:00:27.377
+Expand the framework mappings under a setting.
+
+00:00:27.531 --> 00:00:33.568
+Use Explain on a device for an identified device and review what
+Microsoft actually reported.

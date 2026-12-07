@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+
+00:00:02.600 --> 00:00:09.533
+Select the supported Palo Alto connection for the workspace and review
+its available setup and authorization options.
+
+00:00:09.688 --> 00:00:14.978
+Identify the firewall or management scope before collecting
+configuration evidence.
+
+00:00:15.132 --> 00:00:22.962
+Read the returned observations with their source and timestamp, then
+compare the relevant rule or boundary with the control requirement.
+
+00:00:23.116 --> 00:00:26.700
+Retain the reviewed evidence and identify any collection gaps.

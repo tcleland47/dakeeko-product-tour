@@ -1,0 +1,27 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Intune policies.
+
+
+00:00:05.000 --> 00:00:09.800
+Check connection readiness and choose the existing policy or a
+supported template.
+
+00:00:09.954 --> 00:00:15.693
+Select the tenant and an intended pilot group, then inspect the
+proposed settings and assignments.
+
+00:00:15.847 --> 00:00:20.306
+Prepare the exact review, read the proposed change, and supply the
+reason.
+
+00:00:20.460 --> 00:00:23.852
+Run the approved change only after the required approval.
+
+00:00:24.006 --> 00:00:29.254
+Re-read Microsoft’s result and check device reporting before widening
+assignments.

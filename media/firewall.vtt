@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+
+00:00:02.600 --> 00:00:07.635
+For a supported firewall source, confirm the configured device and
+workspace boundary.
+
+00:00:07.789 --> 00:00:12.546
+Read the returned configuration or event scope, timestamp and source
+coverage.
+
+00:00:12.700 --> 00:00:16.199
+Compare the finding with the diagram and named trust boundary.
+
+00:00:16.353 --> 00:00:22.668
+Record missing coverage or a remediation task, then retain the
+reviewed evidence with the relevant control.

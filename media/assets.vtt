@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Assets.
+
+
+00:00:02.600 --> 00:00:07.187
+Open Assets and add a representative workstation, service or other
+asset.
+
+00:00:07.341 --> 00:00:10.925
+Give it a stable identifier, an owner and a scope category.
+
+00:00:11.079 --> 00:00:19.122
+For a larger inventory, download the current CSV template, keep its
+headers, review the rows, and use Bulk Upload CSV.
+
+00:00:19.276 --> 00:00:22.838
+Inspect the resulting records before exporting the inventory.

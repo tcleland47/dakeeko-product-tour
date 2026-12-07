@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Security Operations.
+
+
+00:00:02.600 --> 00:00:04.243
+Open Monitoring coverage.
+
+00:00:04.397 --> 00:00:10.882
+Register the source and its vendor scope for the selected client or
+enable its connected Sentinel workspace.
+
+00:00:11.036 --> 00:00:17.991
+For a drill, enter the exact Azure exercise incident resource GUID and
+run a collection covering its event time.
+
+00:00:18.145 --> 00:00:20.022
+Verify the case and heartbeat.
+
+00:00:20.177 --> 00:00:26.321
+Investigate late or missing signals and check the paging and on-call
+arrangements for that workspace.

@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Duo Security setup guide.
+
+
+00:00:05.000 --> 00:00:14.109
+For AWS Security Hub, confirm the account and region in scope, run the
+read, and review individual findings and resource identifiers.
+
+00:00:14.264 --> 00:00:21.666
+For Cisco Duo, inspect the linked account, users and authentication
+methods, and check the coverage and enrollment gaps.
+
+00:00:21.820 --> 00:00:26.279
+Review the matching control and supporting evidence before deciding
+its status.

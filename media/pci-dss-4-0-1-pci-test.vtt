@@ -1,0 +1,18 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select PCI DSS preparation.
+
+00:00:02.400 --> 00:00:04.799
+Select Testing & scan evidence.
+
+
+00:00:05.000 --> 00:00:12.040
+Open Testing & scan evidence and document scope, tester, test type,
+dates, outcome and supporting references.
+
+00:00:12.194 --> 00:00:15.522
+Link findings to remediation and retest evidence.
+
+00:00:15.676 --> 00:00:19.708
+Review that the retest covers the same assets before closing the work.

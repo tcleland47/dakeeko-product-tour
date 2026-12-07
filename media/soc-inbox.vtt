@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Security Operations.
+
+
+00:00:02.600 --> 00:00:06.056
+Open the incident inbox in the intended client workspace.
+
+00:00:06.210 --> 00:00:10.925
+Read severity, source, time, owner and current status before claiming
+the case.
+
+00:00:11.079 --> 00:00:16.455
+Inspect its timeline and related cases for matching Sentinel or
+Defender incidents.
+
+00:00:16.609 --> 00:00:22.006
+Record the triage rationale and next action so the next operator can
+follow the decision.

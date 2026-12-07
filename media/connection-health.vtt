@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+
+00:00:02.600 --> 00:00:05.117
+Select the workspace and open Integrations.
+
+00:00:05.272 --> 00:00:10.392
+Use Connected or Available to find the source and read its last
+successful collection.
+
+00:00:10.546 --> 00:00:17.458
+Test the saved connection and inspect permission errors, expired
+authorization, partial pages and stale data.
+
+00:00:17.612 --> 00:00:21.686
+Verify that the external tenant or customer matches the workspace.
+
+00:00:21.841 --> 00:00:26.321
+Re-sync the source, then inspect Items to Review and its evidence
+export.

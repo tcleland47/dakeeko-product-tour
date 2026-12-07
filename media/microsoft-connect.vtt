@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Microsoft 365 setup guide.
+
+
+00:00:05.000 --> 00:00:08.200
+Select the client workspace and choose its actual cloud.
+
+00:00:08.354 --> 00:00:15.949
+Commercial and GCC High use separate Microsoft sign-in authorities,
+permissions and application registrations.
+
+00:00:16.103 --> 00:00:21.628
+An authorized tenant administrator can consent directly or use the
+client consent request.
+
+00:00:21.782 --> 00:00:25.750
+Confirm the returned tenant ID and cloud, then run the first read.
+
+00:00:25.905 --> 00:00:31.259
+Inspect collection coverage and licensing or permission gaps before
+using the findings.

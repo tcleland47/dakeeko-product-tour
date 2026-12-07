@@ -1,0 +1,24 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Wazuh setup guide.
+
+
+00:00:05.000 --> 00:00:09.117
+Open Wazuh and confirm your workspace management role and connection.
+
+00:00:09.272 --> 00:00:13.453
+Map an agent and a configuration check to a known asset and control.
+
+00:00:13.607 --> 00:00:18.130
+Review passing, failing, stale and missing results in the control’s
+evidence.
+
+00:00:18.284 --> 00:00:22.934
+If work is needed, link a POA&M or supported ticket.
+
+00:00:23.089 --> 00:00:26.097
+Compare the next scan with the original observation.

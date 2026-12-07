@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select PCI DSS preparation.
+
+00:00:02.400 --> 00:00:04.799
+Select Payment channels & scope.
+
+
+00:00:05.000 --> 00:00:09.864
+In Payment channels & scope, create a separate record for each
+distinct payment channel.
+
+00:00:10.018 --> 00:00:13.773
+Trace the flow, participating systems, providers and boundaries.
+
+00:00:13.927 --> 00:00:20.924
+Record the handling model and scope rationale, then review it with the
+responsible owner using sanitized descriptions.

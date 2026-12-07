@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Current policies.
+
+
+00:00:05.000 --> 00:00:09.437
+Open the policy and select Explain on a device for a supported
+setting.
+
+00:00:09.592 --> 00:00:14.178
+Search for the exact Intune device name and confirm the device
+identifier.
+
+00:00:14.332 --> 00:00:17.916
+Check group membership, assignments and returned policy status.
+
+00:00:18.070 --> 00:00:21.313
+If reporting is unavailable, retain that limitation.
+
+00:00:21.467 --> 00:00:23.643
+Recheck after the next device report.

@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Huntress.
+
+
+00:00:05.000 --> 00:00:09.331
+Confirm the mapped Huntress organization and inspect a collected
+incident.
+
+00:00:09.485 --> 00:00:13.730
+Check the affected asset, source incident identifier and timestamps.
+
+00:00:13.884 --> 00:00:19.303
+Review the actions available for this connection and their proposed
+effects before submitting a write.
+
+00:00:19.457 --> 00:00:24.470
+Use Open a SOC case for a reviewed incident and retain its source link
+for the analyst.

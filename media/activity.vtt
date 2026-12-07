@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Activity.
+
+00:00:02.400 --> 00:00:04.799
+Select Export CSV.
+
+
+00:00:05.000 --> 00:00:10.461
+Filter activity by date, actor and action to investigate a specific
+workspace change.
+
+00:00:10.616 --> 00:00:15.970
+Open the related control, record or work item and compare the
+timestamp and outcome.
+
+00:00:16.124 --> 00:00:20.007
+Export the filtered log when a reviewer needs a record of the change.
+
+00:00:20.161 --> 00:00:24.001
+Retain the client, period and filter criteria with the export.

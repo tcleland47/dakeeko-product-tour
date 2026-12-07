@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select History.
+
+
+00:00:05.000 --> 00:00:08.435
+Open History and choose Tasks, Tenant checks or Policies.
+
+00:00:08.589 --> 00:00:14.797
+Find the recorded run and inspect each client result, the reviewed
+value, and any verification errors.
+
+00:00:14.951 --> 00:00:20.732
+For the Session Lock example, confirm the same policy reads 900
+seconds after correction.
+
+00:00:20.886 --> 00:00:25.793
+Save the reviewed result to the matching control and assess device
+coverage separately.

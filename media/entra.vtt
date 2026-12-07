@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Intune policies.
+
+
+00:00:05.000 --> 00:00:09.480
+Choose the Entra access or Windows compliance pilot offered for the
+workspace.
+
+00:00:09.634 --> 00:00:14.114
+Read the prerequisites, supported settings and consent status for that
+cloud.
+
+00:00:14.268 --> 00:00:16.658
+Identify the pilot group and exclusions.
+
+00:00:16.812 --> 00:00:20.801
+Inspect the proposed access impact and assignment before approval.
+
+00:00:20.955 --> 00:00:24.817
+Verify the recorded result against the same tenant and policy.

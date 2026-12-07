@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Policies.
+
+
+00:00:02.600 --> 00:00:05.501
+Select a policy family and read its current state.
+
+00:00:05.656 --> 00:00:11.394
+Fill in the actual owner, review cadence and implementation details,
+then generate a draft.
+
+00:00:11.548 --> 00:00:15.196
+Compare the text with the approved version and any drift indicators.
+
+00:00:15.350 --> 00:00:17.889
+Review it before using Save approved policy.
+
+00:00:18.043 --> 00:00:23.078
+Save the corresponding procedure separately and check its steps
+against actual practice.

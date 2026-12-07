@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Veeam backup monitoring setup guide.
+
+
+00:00:05.000 --> 00:00:09.501
+In Veeam, map one company and identify the assets that require backup.
+
+00:00:09.656 --> 00:00:13.304
+Compare expected intervals with the most recent restore points.
+
+00:00:13.458 --> 00:00:19.068
+In AvePoint, open the backup status and inspect the protected
+workloads and job results.
+
+00:00:19.222 --> 00:00:21.910
+Follow up on missing assets or failed jobs.
+
+00:00:22.065 --> 00:00:28.422
+Keep the evidence from a restore test with the relevant control when
+you need to demonstrate recoverability.

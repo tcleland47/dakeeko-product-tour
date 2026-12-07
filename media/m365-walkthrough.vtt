@@ -1,0 +1,102 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Operations.
+
+
+00:00:04.900 --> 00:00:08.313
+Open Microsoft 365 and select Clients.
+
+00:00:08.488 --> 00:00:10.984
+Choose the tenants that should be part of your task.
+
+00:00:11.159 --> 00:00:14.146
+Your workspace role determines which clients you can see.
+
+00:00:14.817 --> 00:00:16.161
+Open Operations.
+
+00:00:16.336 --> 00:00:19.386
+Under Standard jobs, choose Create shared mailbox.
+
+00:00:19.561 --> 00:00:23.273
+Enter a name and a verified domain for each selected tenant.
+
+00:00:23.448 --> 00:00:25.390
+Review the targets before confirming.
+
+00:00:25.565 --> 00:00:27.677
+Open History to check each result.
+
+00:00:28.317 --> 00:00:34.333
+For a government workspace, open GCC High Center to review
+readiness and evidence gaps.
+
+00:00:34.508 --> 00:00:38.774
+When a result points to a configuration issue, follow it into
+Policy Drift.
+
+00:00:38.949 --> 00:00:43.045
+A commercial workspace can open Configuration monitoring
+directly.
+
+00:00:43.650 --> 00:00:48.642
+In Configuration monitoring, open the Intune baseline and find
+Session Lock.
+
+00:00:48.817 --> 00:00:51.185
+This sample tenant reports five minutes.
+
+00:00:51.360 --> 00:00:53.536
+Its approved baseline is fifteen minutes.
+
+00:00:53.711 --> 00:00:56.079
+Select Review fix to inspect the difference.
+
+00:00:56.733 --> 00:01:00.275
+Check the workspace, the observed value and the proposed value.
+
+00:01:00.450 --> 00:01:03.842
+Expand the control mapping to see what the evidence supports.
+
+00:01:04.017 --> 00:01:08.817
+Choose Continue to live target to review the actual policy and
+its assignments.
+
+00:01:09.483 --> 00:01:14.134
+Select the matching policy, enter the reason, and choose Prepare
+exact review.
+
+00:01:14.309 --> 00:01:17.978
+Verify the before and after values and affected assignments.
+
+00:01:18.153 --> 00:01:21.759
+Approve this exact change, then select Run approved change.
+
+00:01:22.400 --> 00:01:26.389
+The result records the change from three hundred to nine hundred
+seconds.
+
+00:01:26.564 --> 00:01:29.572
+This demonstration uses an unassigned policy.
+
+00:01:29.747 --> 00:01:32.670
+Device enforcement requires its own evidence.
+
+00:01:32.845 --> 00:01:36.728
+You can open policy and device status or review the mapped
+control.
+
+00:01:37.400 --> 00:01:42.285
+Select Recheck this finding to compare fresh data against the
+original baseline.
+
+00:01:42.460 --> 00:01:43.868
+Here the difference is gone.
+
+00:01:44.043 --> 00:01:50.721
+When you started from a GCC High finding, use Back to GCC High
+finding to continue the readiness review.

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Integrations.
+
+00:00:02.400 --> 00:00:04.799
+Select Open Intune & Policy Drift Findings setup guide.
+
+
+00:00:05.000 --> 00:00:11.720
+Configure the authorized NinjaOne connection and confirm the external
+organization mapped to this workspace.
+
+00:00:11.874 --> 00:00:14.349
+Collect inventory and patch observations.
+
+00:00:14.503 --> 00:00:18.770
+Inspect representative devices, reporting dates and missing coverage.
+
+00:00:18.924 --> 00:00:24.961
+Link a reviewed observation to the appropriate control and follow up
+on devices that did not report.

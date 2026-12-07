@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Microsoft 365.
+
+00:00:02.400 --> 00:00:04.799
+Select Intune policies.
+
+
+00:00:05.000 --> 00:00:11.997
+Review the supported Conditional Access pilot and verify the tenant,
+test group and emergency-access exclusions.
+
+00:00:12.152 --> 00:00:15.373
+Inspect the proposed effect on users and applications.
+
+00:00:15.527 --> 00:00:19.538
+Start with the supported review or report-only path as appropriate.
+
+00:00:19.692 --> 00:00:24.982
+Keep the change evidence and review the observed impact before
+approving a wider rollout.

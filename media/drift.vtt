@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.399
+Select Configuration monitoring 1.
+
+
+00:00:02.600 --> 00:00:06.205
+Select the workspace and inspect its approved baseline version.
+
+00:00:06.360 --> 00:00:10.093
+Compare the current read with that version, then open the changed
+setting.
+
+00:00:10.247 --> 00:00:18.268
+For Session Lock, compare the observed seconds with the approved
+900-second target and check policy identity and assignments.
+
+00:00:18.422 --> 00:00:23.201
+Review an approved exception’s scope and expiry before deciding to
+remediate.
+
+00:00:23.355 --> 00:00:26.961
+Export the comparison and retain the observed collection time.
