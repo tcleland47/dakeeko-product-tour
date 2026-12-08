@@ -1,22 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Policies.
+00:00:00.208 --> 00:00:03.536
+In the client workspace, open Policies from the sidebar.
 
+00:00:04.099 --> 00:00:09.017
+Start at the top of Policy Builder. The summary shows completed required
 
-00:00:02.600 --> 00:00:05.501
-Select a policy family and read its current state.
+00:00:09.017 --> 00:00:11.886
+fields, intended controls, and the selected template.
 
-00:00:05.656 --> 00:00:11.394
-Fill in the actual owner, review cadence and implementation details,
-then generate a draft.
+00:00:12.448 --> 00:00:16.635
+Choose a policy family. For this walkthrough, select Incident Response.
 
-00:00:11.548 --> 00:00:15.196
-Compare the text with the approved version and any drift indicators.
+00:00:16.635 --> 00:00:19.147
+Each card shows its current status.
 
-00:00:15.350 --> 00:00:17.889
-Review it before using Save approved policy.
+00:00:19.709 --> 00:00:24.152
+In the policy form, enter the policy owner and choose how often the policy
 
-00:00:18.043 --> 00:00:23.078
-Save the corresponding procedure separately and check its steps
-against actual practice.
+00:00:24.152 --> 00:00:24.786
+is reviewed.
+
+00:00:25.349 --> 00:00:29.786
+The Generated policy panel updates as you edit. Check that the text
+
+00:00:29.786 --> 00:00:32.005
+reflects how the client actually works.
+
+00:00:32.568 --> 00:00:36.152
+To keep working on the policy, set Policy status to Draft.
+
+00:00:36.714 --> 00:00:39.018
+Just above the form, click Save draft.
+
+00:00:39.580 --> 00:00:43.833
+After the policy has been approved, enter the approver and approval date,
+
+00:00:43.833 --> 00:00:45.959
+and set Policy status to Approved.
+
+00:00:46.522 --> 00:00:50.867
+Return to the save button, which now reads Save approved policy. Click it
+
+00:00:50.867 --> 00:00:53.540
+to save the policy and link its evidence.
+
+00:00:54.103 --> 00:00:59.170
+Here is a saved Access Control policy. Under the family cards, check how
+
+00:00:59.170 --> 00:01:03.457
+many controls have linked evidence. If links are missing, choose Repair
+
+00:01:03.457 --> 00:01:04.236
+policy links.
+
+00:01:04.799 --> 00:01:09.058
+Farther down the page, the implementation procedure has its own editor. Use
+
+00:01:09.058 --> 00:01:12.607
+Save procedure when you are ready to save those steps.

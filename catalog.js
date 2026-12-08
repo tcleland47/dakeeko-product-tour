@@ -358,8 +358,8 @@
           "route": "policies",
           "path": "Policies → Policy Builder",
           "steps": [
-            "Select a policy family and read its current state. Fill in the actual owner, review cadence and implementation details, then generate a draft.",
-            "Compare the text with the approved version and any drift indicators. Review it before using Save approved policy. Save the corresponding procedure separately and check its steps against actual practice."
+            "Start at the top of Policy Builder. Choose a family, enter the owner and review cadence, and check the generated policy text. Select Draft and click Save draft.",
+            "After approval, enter the approver and approval date, select Approved, and click Save approved policy. Check the evidence-link count under the family cards. Use Save procedure for the implementation steps."
           ]
         },
         {
