@@ -8,9 +8,9 @@
   <title>Dakeeko Product Tour</title>
   <link rel="stylesheet" href="tour.css?v=aa25a63f77f0e06d">
   <script defer src="catalog.js?v=0dc1b301f0ccdf19"></script>
-  <script defer src="media-revisions.js?v=b6836cb0ddcd6f49"></script>
+  <script defer src="media-revisions.js?v=f9c27bf997351bbb"></script>
   <script defer src="offline-captions.js?v=8c97a2958b5e3da6"></script>
-  <script defer src="player.js?v=72caf91bc9645019"></script>
+  <script defer src="player.js?v=de092962d1ae11e8"></script>
 </head>
 <body>
   <a class="skip" href="#lesson-content">Skip to lesson</a>
@@ -25,6 +25,10 @@
       <h1 id="lesson-title">Dakeeko product tour</h1><p id="lesson-path"></p>
       <video id="player" controls playsinline preload="metadata" aria-label="Lesson video"></video>
       <p id="player-status" aria-live="polite"></p>
+      <div id="player-recovery" hidden>
+        <button id="retry-video" type="button">Retry video</button>
+        <a id="open-video">Open video directly</a>
+      </div>
       <div class="playback"><button class="primary" type="button" id="watch-all">Watch the full tour</button><button type="button" id="previous">← Previous</button><button type="button" id="next">Next →</button></div>
       <section class="instructions"><h2>Follow along</h2><ol id="steps"></ol></section>
       <div class="actions"><a id="open-feature" class="primary" href="/">Open in Dakeeko ↗</a><button id="copy-link" type="button">Copy lesson link</button><a id="download" download>Download video</a></div>

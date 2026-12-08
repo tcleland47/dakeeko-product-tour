@@ -1,0 +1,17 @@
+name: Check tour video compatibility
+on:
+  push:
+    paths: ['media/**.mp4', 'catalog.js', '.github/scripts/check-tour-media.py', '.github/workflows/tour-media.yml']
+  pull_request:
+    paths: ['media/**.mp4', 'catalog.js', '.github/scripts/check-tour-media.py', '.github/workflows/tour-media.yml']
+permissions:
+  contents: read
+jobs:
+  check-media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Check each published lesson
+        run: python3 .github/scripts/check-tour-media.py
