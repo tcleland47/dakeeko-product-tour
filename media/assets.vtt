@@ -1,19 +1,30 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Assets.
+00:00:00.000 --> 00:00:05.249
+Select Integrations in the client workspace and find Microsoft
+365.
 
+00:00:05.249 --> 00:00:11.544
+With the correct tenant connected, select Sync to collect devices
+enrolled in Microsoft Intune.
 
-00:00:02.600 --> 00:00:07.187
-Open Assets and add a representative workstation, service or other
-asset.
+00:00:11.544 --> 00:00:15.321
+Open Assets and scroll to Synced Users and Asset Mappings.
 
-00:00:07.341 --> 00:00:10.925
-Give it a stable identifier, an owner and a scope category.
+00:00:15.321 --> 00:00:18.949
+Find the managed device you want and select its checkbox.
 
-00:00:11.079 --> 00:00:19.122
-For a larger inventory, download the current CSV template, keep its
-headers, review the rows, and use Bulk Upload CSV.
+00:00:18.949 --> 00:00:25.671
+Choose the import scope, whether the device handles controlled
+unclassified information, and its location.
 
-00:00:19.276 --> 00:00:22.838
-Inspect the resulting records before exporting the inventory.
+00:00:25.671 --> 00:00:30.344
+Select Import selected to bring the device into the workspace
+inventory.
+
+00:00:30.344 --> 00:00:33.567
+Review the asset record and confirm its details.
+
+00:00:33.567 --> 00:00:40.309
+For assets outside Intune, use Add Asset or download the template
+and use Bulk Upload CSV.

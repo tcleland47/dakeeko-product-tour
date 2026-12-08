@@ -12,11 +12,11 @@
           "id": "start",
           "title": "Choose the right workspace",
           "route": "dashboard",
-          "path": "Workspace switcher → Dashboard",
+          "path": "Workspace selector → Client workspace → Dashboard",
           "steps": [
-            "Sign in and select the organization in the workspace switcher. Read the workspace name before opening client data.",
-            "From Dashboard, check the assessment level, domain progress and work assigned to you. Use a domain to investigate the controls behind its count.",
-            "When you switch clients, confirm the new workspace name and its dashboard totals before continuing."
+            "Select the workspace name near the top of the page to open the menu. The dropdown lists the client workspaces you can access.",
+            "Select the client you want to work in. Here, that is Northstar Defense. Read the workspace name at the top of the page to confirm your selection.",
+            "Open Dashboard to review progress for that workspace. Check the workspace name again whenever you switch clients."
           ]
         },
         {
@@ -80,10 +80,12 @@
           "id": "assets",
           "title": "Build and reconcile the asset inventory",
           "route": "assets",
-          "path": "Assets → Add Asset",
+          "path": "Integrations → Microsoft 365 → Sync → Assets → Import selected",
           "steps": [
-            "Open Assets and add a representative workstation, service or other asset. Give it a stable identifier, an owner and a scope category.",
-            "For a larger inventory, download the current CSV template, keep its headers, review the rows, and use Bulk Upload CSV. Inspect the resulting records before exporting the inventory."
+            "Select Integrations in the client workspace and find Microsoft 365. With the correct tenant connected, select Sync to collect devices enrolled in Microsoft Intune.",
+            "Open Assets and scroll to Synced Users and Asset Mappings. Find the managed device you want and select its checkbox.",
+            "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. Review the asset record and confirm its details.",
+            "For assets outside Intune, use Add Asset or download the template and use Bulk Upload CSV."
           ]
         },
         {

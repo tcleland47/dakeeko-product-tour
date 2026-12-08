@@ -1,11 +1,11 @@
 window.DakeekoTourMediaRevisions = {
-  "start": "67d2b3d9522d0b81",
+  "start": "5f1e448db433725c",
   "setup": "2c030f6d8f79c792",
   "checklist": "9aca0c35ca9e0039",
   "level": "25dde0431926a25e",
   "search": "2671743879d2279c",
   "demo": "9c08ef2f3568bfdd",
-  "assets": "3a418d39ce984f69",
+  "assets": "1e5b8467e3ac7b72",
   "asset-controls": "5844c1e7598050c9",
   "boundary": "7e59df24bc6bbb79",
   "responsibilities": "5d3537ee5c77e69a",

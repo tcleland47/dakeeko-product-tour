@@ -87,7 +87,8 @@
   byId('watch-all').onclick=()=>{if(continuous){continuous=false;player.pause();byId('watch-all').textContent='Watch the full tour';}else{continuous=true;go(0,true);}};
   player.onended=()=>{if(!continuous)return;if(selected+1<lessons.length)go(selected+1,true);else{continuous=false;byId('watch-all').textContent='Watch the full tour';byId('player-status').textContent='Full tour complete.';}};
   player.onerror=()=>{byId('player-status').textContent='The video could not load. You can retry with your browser or follow the written steps below.';};
-  byId('previous').onclick=()=>go(selected-1,continuous);byId('next').onclick=()=>go(selected+1,continuous);
+  byId('previous').onclick = () => go(selected - 1, continuous);
+  byId('next').onclick = () => go(selected + 1, true);
   byId('copy-link').onclick=async()=>{const standalone=document.querySelector('meta[name="dakeeko-app-origin"]') && /^https?:$/.test(location.protocol);
     const url=new URL(standalone ? location.href : 'https://compliance.dakeeko.com/product-tour/index.html');url.search='';url.hash=lessons[selected].id;
     try{await navigator.clipboard.writeText(url.href);byId('link-status').textContent='Lesson link copied.';}catch{byId('link-status').textContent=url.href;}};
