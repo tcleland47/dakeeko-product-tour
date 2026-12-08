@@ -8,3 +8,4 @@ button,.actions a{display:inline-flex;align-items:center;justify-content:center;
 .top-inner .brand{display:inline-flex;align-items:center;padding:.22rem .36rem;background:#f4f9fc;border-radius:5px}
 .brand img{display:block;width:clamp(90px,13vw,140px);height:auto}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+#retry-video[hidden]{display:none}

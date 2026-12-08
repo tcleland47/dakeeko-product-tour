@@ -14,6 +14,9 @@
   const recovery = byId('player-recovery');
   const status = byId('player-status');
   const retryButton = byId('retry-video');
+  const nativeStreams = /^https?:$/.test(location.protocol) &&
+    Boolean(player.canPlayType('application/vnd.apple.mpegurl') || player.canPlayType('application/x-mpegURL'));
+  let sources = [], sourceIndex = 0, wantsPlayback = false, playbackErrors = [];
   const refs = [];
   const locationId = () => location.hash.slice(1);
   const mediaUrl = (id, ext) => 'media/' + id + '.' + ext + '?v=' + (window.DakeekoTourMediaRevisions?.[id] || version);
@@ -62,7 +65,8 @@
     byId('open-feature').href = appOrigin + '/?tourLesson=' + encodeURIComponent(f.id);
     byId('download').href = mediaUrl(f.id,'mp4');
     byId('open-video').href = byId('download').href;
-    recovery.hidden = true;
+    recovery.hidden = !mobile.matches;
+    retryButton.hidden = true;
     byId('steps').replaceChildren(...f.steps.map(step => {const li=document.createElement('li');li.textContent=step;return li;}));
     byId('previous').disabled = index === 0; byId('next').disabled = index === lessons.length-1;
     byId('watch-all').textContent = continuous ? 'Stop full tour' : 'Watch the full tour';
@@ -77,30 +81,69 @@
       track.src = captionObjectUrl;
     }
     if (captionsOn) track.default = true;
-    const videoUrl = new URL(mediaUrl(f.id, 'mp4'), document.baseURI);
-    if (retry && location.protocol !== 'file:') videoUrl.searchParams.set('retry', String(Date.now()));
-    player.append(track); player.src = videoUrl.href; player.load();
+    const revision = window.DakeekoTourMediaRevisions?.[f.id];
+    sources = [];
+    if (revision && /^https?:$/.test(location.protocol) && (mobile.matches || navigator.maxTouchPoints > 0)) {
+      const prefix = 'streams/' + encodeURIComponent(f.id) + '/' + encodeURIComponent(revision) + '/';
+      if (nativeStreams) sources.push({ name: 'Stream', url: prefix + 'lesson.m3u8' });
+      sources.push({ name: 'Mobile MP4', url: prefix + 'mobile.mp4' });
+      byId('open-video').href = prefix + 'mobile.mp4';
+    }
+    sources.push({ name: 'MP4', url: byId('download').href });
+    if (retry && location.protocol !== 'file:') {
+      const stamp = String(Date.now());
+      for (const source of sources) {
+        const fresh = new URL(source.url, document.baseURI);
+        fresh.searchParams.set('retry', stamp);
+        source.url = fresh.href;
+      }
+    }
+    sourceIndex = 0;
+    playbackErrors = [];
+    wantsPlayback = play;
+    player.append(track); player.src = sources[0].url; player.load();
     player.defaultPlaybackRate = rate;
     player.playbackRate = rate;
     if (captionsOn) track.track.mode = 'showing';
     directory();
-    if (play) player.play().catch(() => {if (selected === index && !player.error && recovery.hidden) status.textContent = 'Press Play to continue.';});
+    if (play) startPlayback();
+  }
+  function startPlayback() {
+    const source = player.src;
+    player.play().catch(error => {
+      if (player.src === source && error.name === 'NotAllowedError' && !player.error)
+        status.textContent = 'Tap Play on the video to continue.';
+    });
   }
   function go(index,play) {
     if (index < 0 || index >= lessons.length) return;
     if (locationId() !== lessons[index].id) history.pushState(null,'','#'+lessons[index].id);
     show(index,play);
   }
-  byId('watch-all').onclick=()=>{if(continuous){continuous=false;player.pause();byId('watch-all').textContent='Watch the full tour';}else{continuous=true;go(0,true);}};
+  byId('watch-all').onclick=()=>{if(continuous){continuous=false;wantsPlayback=false;player.pause();byId('watch-all').textContent='Watch the full tour';}else{continuous=true;go(0,true);}};
   player.onended=()=>{if(!continuous)return;if(selected+1<lessons.length)go(selected+1,true);else{continuous=false;byId('watch-all').textContent='Watch the full tour';byId('player-status').textContent='Full tour complete.';}};
   player.onerror = () => {
     if (!player.error) return;
+    playbackErrors.push(sources[sourceIndex].name + ' error ' + player.error.code);
+    if (sourceIndex + 1 < sources.length) {
+      const resumeAt = player.currentTime;
+      player.src = sources[++sourceIndex].url;
+      player.load();
+      if (Number.isFinite(resumeAt) && resumeAt > 0) player.currentTime = resumeAt;
+      if (wantsPlayback) startPlayback();
+      return;
+    }
     recovery.hidden = false;
-    status.textContent = 'This video could not load. Retry here or open the video directly.';
+    retryButton.hidden = false;
+    status.textContent = 'This lesson could not play. ' + playbackErrors.join('. ') + '.';
   };
   // Keep play() inside the tap gesture so mobile browsers can restart with sound.
   retryButton.onclick = () => show(selected, true, true);
-  player.addEventListener('playing', () => { status.textContent = ''; recovery.hidden = true; });
+  player.addEventListener('play', () => { wantsPlayback = true; });
+  player.addEventListener('pause', () => {
+    if (!player.error && !player.ended && player.readyState >= 2) wantsPlayback = false;
+  });
+  player.addEventListener('playing', () => { status.textContent = ''; recovery.hidden = !mobile.matches; retryButton.hidden = true; });
   byId('previous').onclick = () => go(selected - 1, continuous);
   byId('next').onclick = () => go(selected + 1, true);
   byId('copy-link').onclick=async()=>{const standalone=document.querySelector('meta[name="dakeeko-app-origin"]') && /^https?:$/.test(location.protocol);
