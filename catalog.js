@@ -80,12 +80,12 @@
           "id": "assets",
           "title": "Build and reconcile the asset inventory",
           "route": "assets",
-          "path": "Integrations → Microsoft 365 → Sync → Assets → Import selected",
+          "path": "Microsoft 365 → Connections → Sync · Devices & Users → Asset inventory tools",
           "steps": [
-            "Select Integrations in the client workspace and find Microsoft 365. With the correct tenant connected, select Sync to collect devices enrolled in Microsoft Intune.",
-            "Open Assets and scroll to Synced Users and Asset Mappings. Find the managed device you want and select its checkbox.",
+            "Open Microsoft 365 → Connections in the client workspace. Confirm the tenant and select Sync to collect Intune devices and Entra users.",
+            "Open Devices & Users. Search for a device or user and open the matching record. Expand Asset inventory tools to select synced devices for import into the workspace inventory.",
             "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. Review the asset record and confirm its details.",
-            "For assets outside Intune, use Add Asset or download the template and use Bulk Upload CSV."
+            "For assets outside Intune, open Asset inventory tools and use Add Asset or Bulk Upload CSV."
           ]
         },
         {
@@ -502,7 +502,7 @@
           "route": "m365-operations/overview/readiness",
           "path": "Microsoft 365 → Overview → GCC High readiness",
           "steps": [
-            "Select the government workspace and confirm the connected tenant and cloud. Run the Microsoft check, then inspect the returned data, permissions and missing signals.",
+            "In a workspace without a connection, open Microsoft 365 → Overview → GCC High setup to start the guided connection. After connecting, confirm the tenant and run the Microsoft check.",
             "Follow a result into its control, access review or remediation workflow. Review the assessment boundary, assignments and companion evidence before changing an assessment."
           ]
         },
