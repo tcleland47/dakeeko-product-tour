@@ -421,24 +421,24 @@
         {
           "id": "m365-walkthrough",
           "title": "Microsoft 365 Operations walkthrough",
-          "route": "m365-operations/tasks",
-          "path": "Microsoft 365 → Operations",
+          "route": "m365-operations/overview",
+          "path": "Microsoft 365 → Overview",
           "steps": [
-            "Open Microsoft 365 and select Clients. Choose the tenants that should be part of your task. Your workspace role determines which clients you can see.",
-            "Open Operations. Under Standard jobs, choose Create shared mailbox. Enter a name and a verified domain for each selected tenant. Review the targets before confirming. Open History to check each result.",
-            "For a government workspace, open GCC High Center to review readiness and evidence gaps. When a result points to a configuration issue, follow it into Policy Drift. A commercial workspace can open Configuration monitoring directly.",
-            "In Configuration monitoring, open the Intune baseline and find Session Lock. This sample tenant reports five minutes. Its approved baseline is fifteen minutes. Select Review fix to inspect the difference.",
+            "Open Microsoft 365 and select Connections. Choose the tenants that should be part of your task. Your workspace role determines which clients you can see.",
+            "Open Bulk operations. Under Standard jobs, choose Create shared mailbox. Enter a name and a verified domain for each selected tenant. Review the targets before confirming. Open History to check each result.",
+            "In a GCC High workspace, open Overview to review tenant readiness and evidence gaps. In either cloud, open Policies → Baselines & drift to compare Intune settings with the approved baseline.",
+            "In Policies → Baselines & drift, open the Intune baseline and find Session Lock. This sample tenant reports five minutes. Its approved baseline is fifteen minutes. Select Review fix to inspect the difference.",
             "Check the workspace, the observed value and the proposed value. Expand the control mapping to see what the evidence supports. Choose Continue to live target to review the actual policy and its assignments.",
             "Select the matching policy, enter the reason, and choose Prepare exact review. Verify the before and after values and affected assignments. Approve this exact change, then select Run approved change.",
             "The result records the change from three hundred to nine hundred seconds. This demonstration uses an unassigned policy. Device enforcement requires its own evidence. You can open policy and device status or review the mapped control.",
-            "Select Recheck this finding to compare fresh data against the original baseline. Here the difference is gone. When you started from a GCC High finding, use Back to GCC High finding to continue the readiness review."
+            "Select Recheck this finding to compare fresh data against the original baseline. Here the difference is gone. When you started from a GCC High finding, use Back to Microsoft findings to continue the readiness review."
           ]
         },
         {
           "id": "microsoft-connect",
           "title": "Connect and verify the correct Microsoft cloud",
-          "route": "integrations",
-          "path": "Integrations → Microsoft 365 → Setup Guide",
+          "route": "m365-operations/clients",
+          "path": "Microsoft 365 → Connections → Setup guide",
           "steps": [
             "Select the client workspace and choose its actual cloud. Commercial and GCC High use separate Microsoft sign-in authorities, permissions and application registrations.",
             "An authorized tenant administrator can consent directly or use the client consent request. Confirm the returned tenant ID and cloud, then run the first read.",
@@ -449,9 +449,9 @@
           "id": "clients",
           "title": "Connect and select customer tenants",
           "route": "m365-operations/clients",
-          "path": "Microsoft 365 → Clients",
+          "path": "Microsoft 365 → Connections",
           "steps": [
-            "Open Clients, confirm who owns the workspace, and inspect each customer’s tenant ID, cloud and connection state. Select only the clients that belong in the current task.",
+            "Open Connections, confirm who owns the workspace, and inspect each customer’s tenant ID, cloud and connection state. Select only the clients that belong in the current task.",
             "Use the client connection or the supported partner relationship for that tenant. Verify its readiness before opening Operations. Recheck the selection after switching workspaces."
           ]
         },
@@ -459,7 +459,7 @@
           "id": "current-policies",
           "title": "Read current settings and control mappings",
           "route": "m365-operations/current",
-          "path": "Microsoft 365 → Current policies",
+          "path": "Microsoft 365 → Policies → Current policies",
           "steps": [
             "Open Current policies and select Refresh beside the heading. Check the workspace, tenant, cloud and collection time, then inspect Collection coverage.",
             "Search by policy name, setting or control ID. Open a policy to compare its configured value with the approved baseline and see its included or excluded assignments.",
@@ -470,7 +470,7 @@
           "id": "standard-jobs",
           "title": "Run standard Microsoft jobs",
           "route": "m365-operations/tasks",
-          "path": "Microsoft 365 → Operations → Standard jobs",
+          "path": "Microsoft 365 → Bulk operations → Standard jobs",
           "steps": [
             "Select the intended clients and open Standard jobs. Choose the job, such as creating a shared mailbox, and enter the specific values for each tenant.",
             "Review the target domains, names and addresses before confirming. Open History and inspect the individual tenant results. Investigate a partial result before repeating a write."
@@ -480,7 +480,7 @@
           "id": "commands",
           "title": "Run saved and one-off commands",
           "route": "m365-operations/tasks",
-          "path": "Microsoft 365 → Operations → Saved & one-off commands",
+          "path": "Microsoft 365 → Bulk operations → Saved & one-off commands",
           "steps": [
             "Select the authorized customer tenants, then open Saved and one-off commands. Inspect the saved command or enter the intended command and review its parameters.",
             "Confirm the target list and the expected effect. After execution, open the per-client result, inspect errors and retain the reviewed result for follow-up."
@@ -490,7 +490,7 @@
           "id": "tenant-checks",
           "title": "Compare tenant baselines and schedule checks",
           "route": "m365-operations/tasks",
-          "path": "Microsoft 365 → Operations → Tenant checks",
+          "path": "Microsoft 365 → Bulk operations → Tenant checks",
           "steps": [
             "Open Tenant checks and review the saved expectations for the selected clients. Run a comparison and inspect each tenant’s individual findings.",
             "Before enabling an available recurring check, review the schedule and coverage. Check History for completion and freshness. Treat a missing result as a collection issue to investigate."
@@ -499,8 +499,8 @@
         {
           "id": "government",
           "title": "Review GCC High readiness and access",
-          "route": "endpoint-management",
-          "path": "GCC High Center → Results and next steps",
+          "route": "m365-operations/overview/readiness",
+          "path": "Microsoft 365 → Overview → GCC High readiness",
           "steps": [
             "Select the government workspace and confirm the connected tenant and cloud. Run the Microsoft check, then inspect the returned data, permissions and missing signals.",
             "Follow a result into its control, access review or remediation workflow. Review the assessment boundary, assignments and companion evidence before changing an assessment."
@@ -509,8 +509,8 @@
         {
           "id": "drift",
           "title": "Investigate policy drift and approved exceptions",
-          "route": "policy-drift",
-          "path": "Configuration monitoring → Policy Drift",
+          "route": "m365-operations/drift",
+          "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
             "Select the workspace and inspect its approved baseline version. Compare the current read with that version, then open the changed setting.",
             "For Session Lock, compare the observed seconds with the approved 900-second target and check policy identity and assignments.",
@@ -523,7 +523,7 @@
           "route": "deployment-blueprints",
           "path": "Baseline library → Blueprint library",
           "steps": [
-            "Start from a blueprint, an approved JSON export, or the supported Microsoft policy folder import in Configuration monitoring. Inspect the settings, values and policy identifiers before saving a new version.",
+            "Start from a blueprint, an approved JSON export, or the supported Microsoft policy folder import under Microsoft 365 → Policies → Baselines & drift. Inspect the settings, values and policy identifiers before saving a new version.",
             "Confirm the client workspace assignments and active comparison version. Compare now to check that the intended policy maps to the baseline entry."
           ]
         },
@@ -531,7 +531,7 @@
           "id": "intune",
           "title": "Prepare and approve an Intune deployment",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Intune policies",
+          "path": "Microsoft 365 → Policies → Intune policies",
           "steps": [
             "Check connection readiness and choose the existing policy or a supported template. Select the tenant and an intended pilot group, then inspect the proposed settings and assignments.",
             "Prepare the exact review, read the proposed change, and supply the reason. Run the approved change only after the required approval.",
@@ -542,7 +542,7 @@
           "id": "entra",
           "title": "Review Entra and Windows compliance pilots",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Intune policies → Pilot workflows",
+          "path": "Microsoft 365 → Policies → Intune policies → Pilot workflows",
           "steps": [
             "Choose the Entra access or Windows compliance pilot offered for the workspace. Read the prerequisites, supported settings and consent status for that cloud.",
             "Identify the pilot group and exclusions. Inspect the proposed access impact and assignment before approval. Verify the recorded result against the same tenant and policy."
@@ -578,7 +578,7 @@
           "id": "lock-observe",
           "title": "Find the 600-second drift",
           "route": "m365-operations/current",
-          "path": "Microsoft 365 → Current policies → Session Lock",
+          "path": "Microsoft 365 → Policies → Current policies → Session Lock",
           "steps": [
             "In the worked example, the client approved a 900-second inactivity limit for its Windows session lock. The current read shows 600 seconds. Confirm the tenant, policy identifier and approved baseline version before comparing values.",
             "Open the assignments and affected-device information. An unassigned lab policy can demonstrate a configuration correction. Device enforcement requires separate assignment and device evidence."
@@ -1026,8 +1026,8 @@
         {
           "id": "identity-review",
           "title": "Review users, MFA and access changes",
-          "route": "endpoint-management",
-          "path": "Microsoft 365 → Access reviews",
+          "route": "m365-operations/overview/readiness",
+          "path": "Microsoft 365 → Overview → Results",
           "steps": [
             "Review the current user and privileged-role inventory in the connected tenant. Compare accounts, groups and authentication coverage with the expected roles and boundary.",
             "During an offboarding review, identify the specific account and any remaining access. Record the reviewed action, verify the resulting state again, and retain supporting evidence."
@@ -1047,7 +1047,7 @@
           "id": "entra-pilots",
           "title": "Preview Conditional Access impact and exclusions",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Intune policies → Entra pilot",
+          "path": "Microsoft 365 → Policies → Intune policies → Entra pilot",
           "steps": [
             "Review the supported Conditional Access pilot and verify the tenant, test group and emergency-access exclusions. Inspect the proposed effect on users and applications.",
             "Start with the supported review or report-only path as appropriate. Keep the change evidence and review the observed impact before approving a wider rollout."
@@ -1057,7 +1057,7 @@
           "id": "rollout",
           "title": "Stage reusable policies across multiple tenants",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Intune policies → Deployment review",
+          "path": "Microsoft 365 → Policies → Intune policies → Deployment review",
           "steps": [
             "Choose an approved template and the target client workspaces. Compare the target tenant, pilot group, current settings and exclusions for each customer.",
             "Review conflicts and missing permissions individually. Approve the reviewed targets, then open each tenant’s run result and device reporting before progressing to another group."
@@ -2374,7 +2374,7 @@
           "id": "directory",
           "title": "Work with Microsoft directory and mailbox records",
           "route": "m365-operations/clients",
-          "path": "Microsoft 365 → Clients → Directory",
+          "path": "Microsoft 365 → Connections → Directory",
           "steps": [
             "Select one connected tenant and open its available directory view. Search for the intended account or mailbox and verify its domain and identity.",
             "For a change, switch to the supported Operations job and review the target and parameters. Return to the directory or run history to verify the specific result."
