@@ -1,23 +1,43 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Control List.
+00:00:00.208 --> 00:00:04.076
+Choose the client first. Under Compliance, open Evidence Library
 
+00:00:04.076 --> 00:00:08.803
+just below Control List. On a phone, open More, then Evidence
 
-00:00:02.600 --> 00:00:04.499
-Open the control’s Evidence tab.
+00:00:08.803 --> 00:00:09.232
+Library.
 
-00:00:04.653 --> 00:00:09.304
-Select a relevant file from the evidence library or upload a scoped
-document.
+00:00:09.795 --> 00:00:14.463
+Drop a file into the upload area, or click to browse. To read a
 
-00:00:09.458 --> 00:00:13.959
-Preview the file and verify that its contents support the relevant
-objective.
+00:00:14.463 --> 00:00:16.131
+saved document, select its filename.
 
-00:00:14.113 --> 00:00:17.377
-For a policy, retain an operating example as well.
+00:00:16.693 --> 00:00:20.853
+To work on one control, open its Evidence tab in Control List
 
-00:00:17.531 --> 00:00:22.545
-Check the filename, date, owning workspace and linked control before
-closing the review.
+00:00:20.853 --> 00:00:22.240
+and select Link evidence.
+
+00:00:22.802 --> 00:00:26.642
+The library puts linked files first. Select the link button
+
+00:00:26.642 --> 00:00:30.482
+beside a document. Check the control number before changing any
+
+00:00:30.482 --> 00:00:30.867
+links.
+
+00:00:31.429 --> 00:00:35.363
+Choose Done, then Back to control to review the linked files.
+
+00:00:35.363 --> 00:00:37.509
+Clear control simply removes the focus.
+
+00:00:38.072 --> 00:00:42.691
+For a smaller export, select the documents you need and choose
+
+00:00:42.691 --> 00:00:46.050
+Download selected. Download all includes the entire library.

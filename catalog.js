@@ -2,7 +2,7 @@
   if (typeof module === 'object' && module.exports) module.exports = data;
   else root.DakeekoTourCatalog = data;
 })(typeof window === 'undefined' ? globalThis : window, {
-  "version": "v2026.12.07",
+  "version": "v2026.12.17",
   "chapters": [
     {
       "id": "workspace",
@@ -68,6 +68,17 @@
           "steps": [
             "In Help, filter the playbooks by a task such as evidence or Intune. Expand a guide and use its buttons to open the feature.",
             "To rehearse a workflow, launch the full application demo and check the demonstration banner. Use the tour’s chapter links to share the same starting point with a colleague."
+          ]
+        },
+        {
+          "id": "passkeys",
+          "title": "Set up My passkeys for sign-in",
+          "route": "dashboard/passkeys",
+          "path": "Account menu → My passkeys",
+          "steps": [
+            "Select your account menu → My passkeys. Eligible email accounts can register a device or security key. Platform administrators continue using verified sign-in.",
+            "Enter your password and select Send verification code. Verify the email code in the dialog. The verification window lasts five minutes.",
+            "Enter a recognizable passkey name, choose Add passkey and follow your device prompt. Keep PINs and verification codes private."
           ]
         }
       ]
@@ -274,12 +285,13 @@
         },
         {
           "id": "library",
-          "title": "Upload, preview and link evidence",
-          "route": "controls",
-          "path": "Controls → Open control → Evidence",
+          "title": "Upload, link and download evidence",
+          "route": "evidence-library",
+          "path": "Compliance → Evidence Library",
           "steps": [
-            "Open the control’s Evidence tab. Select a relevant file from the evidence library or upload a scoped document. Preview the file and verify that its contents support the relevant objective.",
-            "For a policy, retain an operating example as well. Check the filename, date, owning workspace and linked control before closing the review."
+            "Open the CMMC client workspace. Select Evidence Library below Control List, or More → Evidence Library on mobile. Drop in a file or click the upload area. Select a filename to preview it.",
+            "From Control List, open a control → Evidence → Link evidence. The library shows linked files first. Choose Link to controls next to a file. Confirm the prefilled control ID and check the box only after reviewing the document.",
+            "Choose Done, then Back to control. Clear control removes the focus without removing links. For original files, choose Download all (ZIP) or select files and choose Download selected (ZIP)."
           ]
         },
         {
@@ -305,13 +317,15 @@
         },
         {
           "id": "findings",
-          "title": "Review integration findings",
+          "title": "Resolve findings in Items to Review",
           "route": "integrations",
           "path": "Integrations → Items to Review",
           "steps": [
-            "Pick a finding and read the observed setting, expected condition, collection time and affected scope. Open its source details when the summary is insufficient.",
-            "Use Review in control to compare the observation with the saved assessment. Attach the snapshot as evidence or document the reason for an assessment change.",
-            "Confirm any missing companion evidence before marking an objective met."
+            "Review the source, mapped control and affected devices or accounts. A finding is an observation for review, not an automatic control failure.",
+            "For a supported Microsoft 365 finding, choose Review fix and verify the scope before approving any change. For other findings, read Next steps and use an available task or POA&M action to track follow-up.",
+            "Choose Edit implementation notes to update the mapped control without linking the finding or changing control status. After remediation, sync again and review the new evidence.",
+            "To draft notes from one open Microsoft 365 finding, select Generate implementation notes. Check the dated observation and gaps before editing or saving.",
+            "To draft notes in bulk, filter Items to Review and select Generate notes for all mapped findings. Review one draft per control. Append to preserve existing text, or explicitly confirm replacement. Save notes and link evidence when you want both actions. The control status stays the same."
           ]
         },
         {
