@@ -62,7 +62,9 @@
     byId('chapter-name').textContent = f.chapter.title; byId('version').textContent = version;
     byId('lesson-title').textContent = f.title; byId('lesson-path').textContent = f.path;
     document.title = f.title + ' · Dakeeko Product Tour';
-    byId('open-feature').href = appOrigin + '/?tourLesson=' + encodeURIComponent(f.id);
+    const openFeature = byId('open-feature');
+    openFeature.href = f.id === 'passkeys' ? appOrigin + '/' : appOrigin + '/?tourLesson=' + encodeURIComponent(f.id);
+    openFeature.title = f.id === 'passkeys' ? 'Open Dakeeko, then choose My passkeys in the account menu' : '';
     byId('download').href = mediaUrl(f.id,'mp4');
     byId('open-video').href = byId('download').href;
     recovery.hidden = !mobile.matches;
