@@ -1,21 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Open in Dakeeko ↗.
+00:00:00.000 --> 00:00:09.762
+Click Create Baseline from Microsoft Intune as your primary action, or open
+the Import and Export menu for JSON files and policy folders.
 
+00:00:10.212 --> 00:00:19.705
+Verify imported settings using the plain-English summary chips. Raw JSON
+stays neatly collapsed unless you need to edit keys directly.
 
-00:00:02.600 --> 00:00:10.813
-Start from a blueprint, an approved JSON export, or the supported
-Microsoft policy folder import in Configuration monitoring.
-
-00:00:10.968 --> 00:00:15.960
-Inspect the settings, values and policy identifiers before saving a
-new version.
-
-00:00:16.114 --> 00:00:20.146
-Confirm the client workspace assignments and active comparison
-version.
-
-00:00:20.300 --> 00:00:24.758
-Compare now to check that the intended policy maps to the baseline
-entry.
+00:00:20.155 --> 00:00:28.628
+Promote the new version with Approve and Activate Baseline, then run Compare
+Against Live Microsoft Intune to verify policy coverage.

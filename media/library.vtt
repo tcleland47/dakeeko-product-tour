@@ -1,23 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Control List.
+00:00:00.000 --> 00:00:10.943
+Open Evidence Library under Compliance to upload files once, search by name,
+filter by All, Unlinked, or Linked, and download ZIP archives.
 
+00:00:11.393 --> 00:00:19.865
+Click Scan with AI directly on any uploaded file to map it to relevant
+controls and assessment objectives without leaving the Evidence Library.
 
-00:00:02.600 --> 00:00:04.499
-Open the control’s Evidence tab.
-
-00:00:04.653 --> 00:00:09.304
-Select a relevant file from the evidence library or upload a scoped
-document.
-
-00:00:09.458 --> 00:00:13.959
-Preview the file and verify that its contents support the relevant
-objective.
-
-00:00:14.113 --> 00:00:17.377
-For a policy, retain an operating example as well.
-
-00:00:17.531 --> 00:00:22.545
-Check the filename, date, owning workspace and linked control before
-closing the review.
+00:00:20.315 --> 00:00:30.038
+Review suggested mappings, quotes, and exceptions in the Evidence Analyzer
+receipt, then choose Link Evidence Only or Apply supported changes.

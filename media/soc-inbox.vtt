@@ -1,20 +1,14 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Security Operations.
+00:00:00.000 --> 00:00:09.938
+Start on the refreshed SOC v2 Overview to check top KPI tiles, active feed
+health, and the 3-step Quick-Start guide when onboarding a client.
 
+00:00:10.388 --> 00:00:19.226
+In the Incident Inbox, scan severity pills and SLA age badges, then click
+inline Claim to take ownership directly from the queue.
 
-00:00:02.600 --> 00:00:06.056
-Open the incident inbox in the intended client workspace.
-
-00:00:06.210 --> 00:00:10.925
-Read severity, source, time, owner and current status before claiming
-the case.
-
-00:00:11.079 --> 00:00:16.455
-Inspect its timeline and related cases for matching Sentinel or
-Defender incidents.
-
-00:00:16.609 --> 00:00:22.006
-Record the triage rationale and next action so the next operator can
-follow the decision.
+00:00:19.676 --> 00:00:30.768
+Inside the case, follow the 5 response playbook checklists, inspect Intune
+and Endpoint Agent device context, and use Block or offboard user when
+needed.
