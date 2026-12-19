@@ -2,7 +2,7 @@
   if (typeof module === 'object' && module.exports) module.exports = data;
   else root.DakeekoTourCatalog = data;
 })(typeof window === 'undefined' ? globalThis : window, {
-  "version": "v2026.12.07",
+  "version": "v2026.12.19",
   "chapters": [
     {
       "id": "workspace",
@@ -83,9 +83,9 @@
           "path": "Microsoft 365 → Connections → Sync · Devices & Users → Asset inventory tools",
           "steps": [
             "Open Microsoft 365 → Connections in the client workspace. Confirm the tenant and select Sync to collect Intune devices and Entra users.",
-            "Open Devices & Users. Search for a device or user and open the matching record. Expand Asset inventory tools to select synced devices for import into the workspace inventory.",
-            "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. Review the asset record and confirm its details.",
-            "For assets outside Intune, open Asset inventory tools and use Add Asset or Bulk Upload CSV."
+            "Open Devices & Users. Search for a device or user and inspect live Intune telemetry including BitLocker encryption, Defender protection and signature age, compliance state, and last sync freshness. Expand Asset inventory tools to select synced devices for import into the workspace inventory.",
+            "For Active Directory, Windows Server, Workgroup, or non-Intune machines, deploy the read-only Dakeeko Endpoint Agent (1-line PowerShell collector or fleet enrollment token) or import a SHA-256 verified offline JSON bundle.",
+            "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. For other assets, use Add Asset or Bulk Upload CSV."
           ]
         },
         {
@@ -279,6 +279,7 @@
           "path": "Controls → Open control → Evidence",
           "steps": [
             "Open the control’s Evidence tab. Select a relevant file from the evidence library or upload a scoped document. Preview the file and verify that its contents support the relevant objective.",
+            "Use Scan with AI directly from the Evidence Library to map uploaded files to relevant controls and assessment objectives without switching tabs. Review every suggested mapping before approving changes.",
             "For a policy, retain an operating example as well. Check the filename, date, owning workspace and linked control before closing the review."
           ]
         },
@@ -298,7 +299,7 @@
           "route": "controls",
           "path": "Evidence Analyzer → Review AI Apply Options",
           "steps": [
-            "Analyze the selected evidence, then inspect the suggested control links, status changes, notes and objectives. Review the proposed change for each selected control.",
+            "Launch the Evidence Analyzer directly from an uploaded document in the Evidence Library or from Keeko AI, then inspect the suggested control links, status changes, notes and objectives. Review the proposed change for each selected control.",
             "Use Link Evidence Only to retain the files without updating the assessment. Choose Apply AI Changes when the selected assessment edits have been reviewed.",
             "Read the receipt for newly met, already met and pending objectives. Open View affected controls and compare the saved results with the dashboard."
           ]
@@ -425,7 +426,8 @@
           "path": "Microsoft 365 → Overview",
           "steps": [
             "Open Microsoft 365 and select Connections. Choose the tenants that should be part of your task. Your workspace role determines which clients you can see.",
-            "Open Bulk operations. Under Standard jobs, choose Create shared mailbox. Enter a name and a verified domain for each selected tenant. Review the targets before confirming. Open History to check each result.",
+            "Open Bulk operations. Under Standard jobs, choose Create shared mailbox or start from a guided workflow such as the no-JSON Session Lock starter. Enter a name and verified domain where required, review targets before confirming, and open History to check each result.",
+            "In Devices & Users or Microsoft 365 Overview, inspect live Intune device telemetry (BitLocker encryption, Defender health and signature age, compliance, and sync freshness) and trigger remote Quick or Full Microsoft Defender scans on supported Windows devices.",
             "In a GCC High workspace, open Overview to review tenant readiness and evidence gaps. In either cloud, open Policies → Baselines & drift to compare Intune settings with the approved baseline.",
             "In Policies → Baselines & drift, open the Intune baseline and find Session Lock. This sample tenant reports five minutes. Its approved baseline is fifteen minutes. Select Review fix to inspect the difference.",
             "Check the workspace, the observed value and the proposed value. Expand the control mapping to see what the evidence supports. Choose Continue to live target to review the actual policy and its assignments.",
@@ -533,9 +535,9 @@
           "route": "m365-operations/policies",
           "path": "Microsoft 365 → Policies → Intune policies",
           "steps": [
-            "Check connection readiness and choose the existing policy or a supported template. Select the tenant and an intended pilot group, then inspect the proposed settings and assignments.",
+            "Check connection readiness and choose an existing unassigned policy, the no-JSON Session Lock starter, or a supported Windows Settings Catalog JSON template. Select the tenant and an intended pilot group, then inspect the proposed settings and assignments.",
             "Prepare the exact review, read the proposed change, and supply the reason. Run the approved change only after the required approval.",
-            "Re-read Microsoft’s result and check device reporting before widening assignments."
+            "Re-read Microsoft’s result and check live device reporting (including compliance, BitLocker, and Defender status) before widening assignments. Trigger a Quick or Full Defender scan directly from Dakeeko when updated device scan evidence is needed."
           ]
         },
         {
@@ -555,7 +557,7 @@
           "path": "Current policies → Explain on a device",
           "steps": [
             "Open the policy and select Explain on a device for a supported setting. Search for the exact Intune device name and confirm the device identifier.",
-            "Check group membership, assignments and returned policy status. If reporting is unavailable, retain that limitation. Recheck after the next device report."
+            "Check group membership, assignments, returned policy status, and live Intune telemetry (BitLocker encryption, Defender realtime protection and signature age, compliance, and last sync freshness). Trigger a Quick or Full Defender scan if needed, and retain any unavailable reporting limitation."
           ]
         },
         {
@@ -829,9 +831,10 @@
           "route": "integrations",
           "path": "Integrations → Evidence sources",
           "steps": [
-            "Open Connect an evidence source and choose the supported provider or custom event format. Keep the source bound to the intended workspace and verify a test delivery.",
-            "Review CrowdStrike, SentinelOne or another configured source in its available workflow. For Jamf or Intune configuration comparisons, check the baseline and affected devices.",
-            "Inspect the received event and its mapped observation in the review queue. A delivery alone does not determine a control’s status."
+            "Open Integrations or Devices & Users to deploy the read-only Dakeeko Endpoint Agent (1-line PowerShell collector for Windows workstations and servers across Active Directory, Entra ID, Hybrid, or Workgroup) or connect a supported provider/webhook source.",
+            "The Endpoint Agent verifies BitLocker, Defender health, third-party EDR/RMM tools (Huntress, SentinelOne, CrowdStrike, Sophos, Bitdefender, NinjaOne, Syncro, Veeam), FIPS 140, firewall, SMBv1, RDP/NLA, local admins, USB restrictions, TPM/Secure Boot/Credential Guard, NTP sync, audit logs, and OS patch posture—mapped across 7 frameworks.",
+            "Scale deployment across clients with workspace enrollment tokens (RMM/GPO) and automatic key rotation, or import SHA-256 verified offline JSON bundles from air-gapped networks.",
+            "Run the built-in Email DNS Security check (SPF, DMARC, and DKIM) for customer domains to evaluate enforcement policies across 7 frameworks and save SHA-256 hashed snapshots directly to the Evidence Library."
           ]
         }
       ]
@@ -1039,7 +1042,8 @@
           "route": "assets",
           "path": "Assets → Synced Users & Asset Mappings",
           "steps": [
-            "Choose the workspace with a healthy Microsoft connection. Review synced users and devices, the latest collection time, and existing asset matches.",
+            "Choose the workspace with a healthy Microsoft connection. Review synced users and devices, live Intune telemetry (BitLocker, Defender health and signature age, compliance, and last sync freshness), and existing asset matches.",
+            "For Windows workstations or servers outside Intune (Active Directory, Hybrid, Workgroup, or air-gapped networks), collect posture via the read-only Dakeeko Endpoint Agent or an offline SHA-256 JSON bundle.",
             "Compare stable identifiers before creating or linking inventory records. Resolve ambiguous or duplicate matches manually and check the control’s linked asset list."
           ]
         },
