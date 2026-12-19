@@ -267,20 +267,20 @@
           "route": "reports/gap-assessment",
           "path": "Reports → Gap Assessment",
           "steps": [
-            "Start with controls needing work, then open the gap report. Separate unassessed items from controls already reviewed as partial or unmet.",
-            "Inspect the underlying control and assessment level before interpreting a score. In Help, the SPRS scoring guide explains how deductions are applied.",
-            "Generate a fresh report after a saved assessment change and compare the same scope."
+            "Open the inline Gap Assessment v2 workspace to see your live SPRS score, compliance percentage, and separate Not Met vs. Unassessed counts so unreviewed controls are distinct from confirmed failures.",
+            "Click any of the 14 family tiles to filter findings, use the live search bar and status chips (High, Not Met, Partial, Unassessed, AI Reviewed), and switch the remediation effort toggle between All and Assessed controls.",
+            "Review structured remediation steps with dedicated Evidence to attach strips, and use Open Control, Link Evidence, or Create POA&M directly on each card. Choose Executive Summary, Assessed Gaps Only, or Full 110 Controls from the PDF export dropdown to download a white-label report."
           ]
         },
         {
           "id": "library",
-          "title": "Upload, preview and link evidence",
-          "route": "controls",
-          "path": "Controls → Open control → Evidence",
+          "title": "Upload, link and download evidence",
+          "route": "evidence-library",
+          "path": "Compliance → Evidence Library",
           "steps": [
-            "Open the control’s Evidence tab. Select a relevant file from the evidence library or upload a scoped document. Preview the file and verify that its contents support the relevant objective.",
-            "Use Scan with AI directly from the Evidence Library to map uploaded files to relevant controls and assessment objectives without switching tabs. Review every suggested mapping before approving changes.",
-            "For a policy, retain an operating example as well. Check the filename, date, owning workspace and linked control before closing the review."
+            "Open Evidence Library below Control List. On mobile look under More. Upload once in the workspace where the evidence belongs, preview the original, and use the link icon to attach it to a control.",
+            "Use live search with All / Unlinked / Linked filters, click Scan with AI on individual files, or run AI Scan Unlinked to map new uploads to controls and assessment objectives. Review every suggested mapping before approving changes.",
+            "Choose Download all (ZIP), or select files for Download selected (ZIP). Use Analysis history to review saved analyzer results."
           ]
         },
         {
@@ -475,6 +475,7 @@
           "path": "Microsoft 365 → Bulk operations → Standard jobs",
           "steps": [
             "Select the intended clients and open Standard jobs. Choose the job, such as creating a shared mailbox, and enter the specific values for each tenant.",
+            "For single-client changes on a linked, ready tenant, you can also run Create user, Create shared mailbox, and Offboard user directly on the Devices & Users → Users tab.",
             "Review the target domains, names and addresses before confirming. Open History and inspect the individual tenant results. Investigate a partial result before repeating a write."
           ]
         },
@@ -514,9 +515,9 @@
           "route": "m365-operations/drift",
           "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
-            "Select the workspace and inspect its approved baseline version. Compare the current read with that version, then open the changed setting.",
-            "For Session Lock, compare the observed seconds with the approved 900-second target and check policy identity and assignments.",
-            "Review an approved exception’s scope and expiry before deciding to remediate. Export the comparison and retain the observed collection time."
+            "Select the workspace and check the Endpoint Baseline card’s Draft, Approved · Active, or Archived status pill and full-width Baseline / Version selector.",
+            "Review the plain-English settings summary above Advanced JSON baseline values, confirm the date-only effective date, and click Approve & Activate Baseline when ready (or Save Draft while iterating).",
+            "Once approved, select Compare Against Live to check current settings against that version. For Session Lock, compare the observed seconds with the approved 900-second target, review any approved exception’s scope and expiry, and export the comparison with its collection time."
           ]
         },
         {
@@ -525,8 +526,9 @@
           "route": "deployment-blueprints",
           "path": "Baseline library → Blueprint library",
           "steps": [
-            "Start from a blueprint, an approved JSON export, or the supported Microsoft policy folder import under Microsoft 365 → Policies → Baselines & drift. Inspect the settings, values and policy identifiers before saving a new version.",
-            "Confirm the client workspace assignments and active comparison version. Compare now to check that the intended policy maps to the baseline entry."
+            "Open the Endpoint Baseline card under Microsoft 365 → Policies → Baselines & drift and click Create Baseline to start from a sync, or open the Import / Export menu to choose Import Baseline JSON, Import Microsoft Policy Folder, or Export Baseline JSON.",
+            "Inspect the plain-English settings summary (and expand Advanced JSON baseline values only if needed), set the date-only effective date, and click Approve & Activate Baseline to promote the new version.",
+            "Confirm the client workspace assignments and active comparison version, then select Compare Against Live to verify that the intended policy maps to the baseline entry."
           ]
         },
         {
@@ -619,8 +621,9 @@
           "route": "security-operations",
           "path": "Connections → Security Operations → Incident inbox",
           "steps": [
-            "Open the incident inbox in the intended client workspace. Read severity, source, time, owner and current status before claiming the case.",
-            "Inspect its timeline and related cases for matching Sentinel or Defender incidents. Record the triage rationale and next action so the next operator can follow the decision."
+            "Start on the refreshed SOC v2 Overview to check top KPI tiles (or follow the 3-step Quick-Start card if no feeds are active), then open the incident inbox in the intended client workspace.",
+            "Read severity, source, SLA age badge, time, owner and current status, and use inline Claim to take ownership directly from the queue.",
+            "Inspect the case timeline, 5 response playbook checklists, alert suppression rules (with optional expiration), and Intune plus Dakeeko Endpoint Agent context on the Affected device panel. Use Block / offboard user when immediate containment is needed."
           ]
         },
         {
@@ -630,7 +633,7 @@
           "path": "Security Operations → Case timeline",
           "steps": [
             "Open the case and record the handoff with the receiving operator and outstanding work. The recipient accepts the handoff.",
-            "Prepare a client update and review what will be published. Check the published view separately from internal analyst notes. Resolve the case after documenting the outcome and evidence."
+            "Use Draft client update to prepare a clear customer summary and review what will be published separately from internal analyst notes. Complete the relevant response playbook checklist and resolve the case after documenting the outcome and evidence."
           ]
         },
         {
@@ -639,9 +642,9 @@
           "route": "security-operations",
           "path": "Security Operations → Monitoring coverage",
           "steps": [
-            "Open Monitoring coverage. Register the source and its vendor scope for the selected client or enable its connected Sentinel workspace.",
-            "For a drill, enter the exact Azure exercise incident resource GUID and run a collection covering its event time. Verify the case and heartbeat.",
-            "Investigate late or missing signals and check the paging and on-call arrangements for that workspace."
+            "Open Monitoring coverage to register a source, enable a connected Sentinel workspace, or configure opt-in app-only certificate auth for 24/7 Defender alert polling across Commercial and GCC High.",
+            "Configure Teams, Slack, or generic HTTPS webhook alerting (including post-commit notifications for incoming feeds and manual cases), and manage alert suppression rules to reduce known noise.",
+            "For a drill, enter the exact Azure exercise incident resource GUID and run a collection covering its event time. Verify the case, heartbeat, and paging arrangements for that workspace."
           ]
         },
         {
@@ -660,8 +663,8 @@
           "route": "security-operations",
           "path": "Security Operations → Reports & evidence",
           "steps": [
-            "Open Reports and evidence to review the published responsibility matrix and reporting coverage. Inspect the timeline export before sharing it with an analyst or the client.",
-            "An authorized admin can place a case on legal hold and review retention eligibility. Preview the fields included in an evidence draft before publishing it to the library."
+            "Open Reports and evidence to review the published responsibility matrix, reporting coverage, and download an Executive PDF report summarizing SOC posture and response activity.",
+            "Inspect the timeline export before sharing it with an analyst or the client. An authorized admin can place a case on legal hold, review retention eligibility, and preview an evidence draft before publishing it to the library."
           ]
         },
         {
@@ -670,7 +673,7 @@
           "route": "security-operations",
           "path": "Security Operations → Managed client queue",
           "steps": [
-            "In a provider workspace, open the managed client queue. Filter cases and verify the client name before taking ownership or opening a case.",
+            "In a provider workspace, open the managed client queue. Use Portfolio search along with the Urgent and Late filters to locate priority cases, and verify the client name before claiming or opening a case.",
             "Check the client-specific duty and escalation plan, document the decision in that client’s timeline, and return to the portfolio to review outstanding work."
           ]
         }
@@ -850,7 +853,7 @@
           "path": "Reports → Executive Summary / Gap Assessment",
           "steps": [
             "Open Executive Summary and verify the client, scope and assessment date. Preview the summary and inspect which controls and open work drive its totals.",
-            "Open Gap Assessment to identify outstanding items and their owners. Regenerate the report after saved changes, then download the reviewed PDF."
+            "Open Gap Assessment to review the live SPRS score, family breakdown, and open items. Regenerate after saved changes, then choose Executive Summary, Assessed Gaps Only, or Full 110 Controls to export a white-label navy/cyan PDF with unsplit control cards and Page X of Y footers."
           ]
         },
         {
