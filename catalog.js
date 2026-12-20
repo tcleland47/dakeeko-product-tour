@@ -1007,7 +1007,7 @@
           "path": "Account → Subscription and workspace access",
           "steps": [
             "Review the billing owner and current workspace coverage before adding a framework or workspace. Check which program is enabled for this client and which role the signed-in person has.",
-            "Review the displayed billing terms before any purchase. After authorization, reopen the workspace and verify the program or capacity that was provisioned.",
+            "When a monthly workspace preview shows an upfront payment, check the full rate due today and the credit toward the next renewal. An eligible switch to annual applies that credit once, separately from annual savings. After payment, verify access in the client workspace.",
             "Eligible monthly subscribers can select Check annual savings in My Account. Review the total for your current workspaces and the effective date before confirming. Switching to annual keeps the original end date of a first-year offer."
           ]
         },
