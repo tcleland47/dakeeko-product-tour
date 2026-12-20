@@ -573,7 +573,7 @@
             "Confirm the workspace and framework. Filter by status or search for a policy such as Session Lock.",
             "Check which devices reported success and which are still pending. Select View evidence file to inspect the original snapshot.",
             "Partial coverage and Ready for review become stale after 24 hours. Recheck the policy in Microsoft 365, then refresh this view.",
-            "Switch frameworks to see the mapped references in CMMC, NIST CSF 2.0, ISO 27001, SOC 2, HIPAA and PCI DSS. Each framework requires workspace access.",
+            "Switch frameworks to review mapped references in CMMC, NIST CSF 2.0, ISO 27001, SOC 2, HIPAA, PCI DSS and FTC Safeguards. Each framework requires workspace access.",
             "Expand a reference and review the remaining checks. Technical evidence leaves control decisions and scores unchanged."
           ]
         },
