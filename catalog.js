@@ -2,7 +2,7 @@
   if (typeof module === 'object' && module.exports) module.exports = data;
   else root.DakeekoTourCatalog = data;
 })(typeof window === 'undefined' ? globalThis : window, {
-  "version": "v2026.12.19",
+  "version": "v2026.12.20",
   "chapters": [
     {
       "id": "workspace",
@@ -84,7 +84,7 @@
           "steps": [
             "Open Microsoft 365 → Connections in the client workspace. Confirm the tenant and select Sync to collect Intune devices and Entra users.",
             "Open Devices & Users. Search for a device or user and inspect live Intune telemetry including BitLocker encryption, Defender protection and signature age, compliance state, and last sync freshness. Expand Asset inventory tools to select synced devices for import into the workspace inventory.",
-            "For Active Directory, Windows Server, Workgroup, or non-Intune machines, deploy the read-only Dakeeko Endpoint Agent (1-line PowerShell collector or fleet enrollment token) or import a SHA-256 verified offline JSON bundle.",
+            "For Windows systems outside Intune, open Agent fleet & offline import. Check the workspace, choose the signed Dakeeko Endpoint Agent installer or an offline JSON bundle, and verify the device report before linking an asset.",
             "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. For other assets, use Add Asset or Bulk Upload CSV."
           ]
         },
@@ -280,7 +280,8 @@
           "steps": [
             "Open Evidence Library below Control List. On mobile look under More. Upload once in the workspace where the evidence belongs, preview the original, and use the link icon to attach it to a control.",
             "Use live search with All / Unlinked / Linked filters, click Scan with AI on individual files, or run AI Scan Unlinked to map new uploads to controls and assessment objectives. Review every suggested mapping before approving changes.",
-            "Choose Download all (ZIP), or select files for Download selected (ZIP). Use Analysis history to review saved analyzer results."
+            "Choose Download all (ZIP), or select files for Download selected (ZIP). Use Analysis history to review saved analyzer results.",
+            "Open a Microsoft policy observation to preview its saved status, scope and verification time. Use Policy coverage in the client workspace to see current findings and remaining checks."
           ]
         },
         {
@@ -516,6 +517,7 @@
           "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
             "Select the workspace and check the Endpoint Baseline card’s Draft, Approved · Active, or Archived status pill and full-width Baseline / Version selector.",
+            "When you import a policy folder, check the comparable settings and policy counts. If Compare is unavailable, refresh the live tenant data and resolve any incomplete collections. An empty comparison is not proof that the tenant matches the baseline.",
             "Review the plain-English settings summary above Advanced JSON baseline values, confirm the date-only effective date, and click Approve & Activate Baseline when ready (or Save Draft while iterating).",
             "Once approved, select Compare Against Live to check current settings against that version. For Session Lock, compare the observed seconds with the approved 900-second target, review any approved exception’s scope and expiry, and export the comparison with its collection time."
           ]
@@ -532,11 +534,56 @@
           ]
         },
         {
+          "id": "windows-baseline-library",
+          "title": "Deploy a Windows baseline across clients",
+          "route": "m365-operations/library",
+          "path": "Microsoft 365 → Policies → Baseline Library → Windows & Intune",
+          "steps": [
+            "Choose Essential, Advanced or Hardened. Select Customize a copy to create a private baseline for your MSP.",
+            "Name the baseline, choose the modules and check each value. This example keeps Session Lock and Windows Firewall. Save the private version.",
+            "Select Deploy Security Baseline, choose the clients and select Sync and Compare.",
+            "Review missing settings, existing values and conflicts for each client. Only missing settings can proceed. Resolve gaps in the live inventory before including a held client.",
+            "Choose a small pilot group and verify its device count. Leave the policy unassigned for any client whose pilot group is still being decided.",
+            "Confirm each tenant, the proposed settings, licensing and recovery access. Record the reason for the change.",
+            "Save the rollout for approval. This step sends no changes to Microsoft.",
+            "Open the saved review. Approve creation and assignment separately. After Microsoft verifies a change, check the device results in the client workspace."
+          ]
+        },
+        {
+          "id": "cloud-baseline-library",
+          "title": "Compare Microsoft 365 cloud baselines across clients",
+          "route": "m365-operations/library/cloud",
+          "path": "Microsoft 365 → Policies → Baseline Library → Microsoft 365 cloud",
+          "steps": [
+            "Open the Microsoft 365 cloud tab in Baseline Library. Choose Essential or use Customize a copy to save a private set of checks.",
+            "Choose your clients and select Compare cloud settings. Each tenant gets a separate read-only comparison.",
+            "Expand a client report. For a difference such as Entra guest invitations, review the current value, proposed restriction and tenant-wide impact.",
+            "Confirm the exact client and scope. After approval, enter your reason, acknowledge the change and select Apply and verify.",
+            "Check History for Microsoft verification. Recheck an uncertain result before considering any further change. Compare again to refresh the other checks.",
+            "Conditional Access pilots start in report-only mode. Review sign-in impact, exclusions and emergency access before enforcement. Imported reports provide context for review."
+          ]
+        },
+        {
+          "id": "policy-coverage",
+          "title": "Review policy coverage across all six frameworks",
+          "route": "m365-operations/library/coverage",
+          "path": "Microsoft 365 → Policies → Baseline Library → Current workspace coverage",
+          "steps": [
+            "Select the client workspace and open Current workspace coverage. You can also open Policy coverage from a control or a framework review page.",
+            "Confirm the workspace and framework. Filter by status or search for a policy such as Session Lock.",
+            "Check which devices reported success and which are still pending. Select View evidence file to inspect the original snapshot.",
+            "Partial coverage and Ready for review become stale after 24 hours. Recheck the policy in Microsoft 365, then refresh this view.",
+            "Switch frameworks to see the mapped references in CMMC, NIST CSF 2.0, ISO 27001, SOC 2, HIPAA and PCI DSS. Each framework requires workspace access.",
+            "Expand a reference and review the remaining checks. Technical evidence leaves control decisions and scores unchanged."
+          ]
+        },
+        {
           "id": "intune",
           "title": "Prepare and approve an Intune deployment",
           "route": "m365-operations/policies",
           "path": "Microsoft 365 → Policies → Intune policies",
           "steps": [
+            "In Compliance Automation, open Deployment package and select Sync and Compare. Check the selected framework and the latest Intune coverage. An Unknown result needs more information before you can select a missing setting.",
             "Check connection readiness and choose an existing unassigned policy, the no-JSON Session Lock starter, or a supported Windows Settings Catalog JSON template. Select the tenant and an intended pilot group, then inspect the proposed settings and assignments.",
             "Prepare the exact review, read the proposed change, and supply the reason. Run the approved change only after the required approval.",
             "Re-read Microsoft’s result and check live device reporting (including compliance, BitLocker, and Defender status) before widening assignments. Trigger a Quick or Full Defender scan directly from Dakeeko when updated device scan evidence is needed."
@@ -834,10 +881,10 @@
           "route": "integrations",
           "path": "Integrations → Evidence sources",
           "steps": [
-            "Open Integrations or Devices & Users to deploy the read-only Dakeeko Endpoint Agent (1-line PowerShell collector for Windows workstations and servers across Active Directory, Entra ID, Hybrid, or Workgroup) or connect a supported provider/webhook source.",
-            "The Endpoint Agent verifies BitLocker, Defender health, third-party EDR/RMM tools (Huntress, SentinelOne, CrowdStrike, Sophos, Bitdefender, NinjaOne, Syncro, Veeam), FIPS 140, firewall, SMBv1, RDP/NLA, local admins, USB restrictions, TPM/Secure Boot/Credential Guard, NTP sync, audit logs, and OS patch posture—mapped across 7 frameworks.",
-            "Scale deployment across clients with workspace enrollment tokens (RMM/GPO) and automatic key rotation, or import SHA-256 verified offline JSON bundles from air-gapped networks.",
-            "Run the built-in Email DNS Security check (SPF, DMARC, and DKIM) for customer domains to evaluate enforcement policies across 7 frameworks and save SHA-256 hashed snapshots directly to the Evidence Library."
+            "In Devices & Users, open Agent fleet & offline import. Select the client workspace and review the signed Dakeeko Endpoint Agent installer or Intune deployment package before piloting it.",
+            "Use workspace-specific enrollment for managed deployments. For disconnected devices, review and import the verified offline bundle in the intended workspace.",
+            "Filter the fleet by last report to find waiting, stale and offline devices. Inspect the latest reported BitLocker, firewall and Defender observations. Review exceptions and check the scope before using them as evidence.",
+            "For other endpoint providers, check connection health and the most recent webhook or sync result in Integrations."
           ]
         }
       ]
@@ -960,7 +1007,8 @@
           "path": "Account → Subscription and workspace access",
           "steps": [
             "Review the billing owner and current workspace coverage before adding a framework or workspace. Check which program is enabled for this client and which role the signed-in person has.",
-            "Review the displayed billing terms before any purchase. After authorization, reopen the workspace and verify the program or capacity that was provisioned."
+            "Review the displayed billing terms before any purchase. After authorization, reopen the workspace and verify the program or capacity that was provisioned.",
+            "Eligible monthly subscribers can select Check annual savings in My Account. Review the total for your current workspaces and the effective date before confirming. Switching to annual keeps the original end date of a first-year offer."
           ]
         },
         {
@@ -990,7 +1038,8 @@
           "path": "Admin → Account Directory",
           "steps": [
             "Platform administrators open Account Directory, select the exact user or billing owner, and review role, recent sign-ins and workspace relationships.",
-            "Distinguish a fresh sign-in from an app reopen. Verify the account and organization before investigating access or correcting a provisioning issue."
+            "Distinguish a fresh sign-in from an app reopen. Verify the account and organization before investigating access or correcting a provisioning issue.",
+            "For an approved account-specific offer, open Custom Pricing for the billing owner. Verify the monthly amount, annual equivalent and offer period. Additional client workspaces retain their standard rates."
           ]
         },
         {
@@ -2403,7 +2452,7 @@
           "route": "team",
           "path": "Sign in → Account connection",
           "steps": [
-            "Use the sign-in method associated with your account and complete any verification prompt. Confirm the expected account and workspace before opening records.",
+            "Enter the one-time code from your email and choose Verify sign-in code. If you already have a passkey, select Sign in with a passkey and complete the device prompt. Confirm the correct account and workspace.",
             "If a program is missing, check the invitation, workspace selection and role with its owner. For Microsoft consent errors, confirm the tenant and cloud in the connection setup separately."
           ]
         },
