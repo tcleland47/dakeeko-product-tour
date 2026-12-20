@@ -210,9 +210,9 @@
         },
         {
           "id": "intro-ftc",
-          "title": "FTC Safeguards Rule",
+          "title": "FTC Safeguards crosswalk",
           "route": "frameworks/ftc",
-          "path": "Frameworks → FTC Safeguards Rule",
+          "path": "Frameworks → Crosswalk → FTC Safeguards",
           "steps": [
             "In Frameworks, find the tools beneath the framework cards and choose FTC Safeguards. This workbench organizes a review of the safeguards program using the records in the selected client workspace.",
             "Use the readiness summary to locate items that need attention. The summary is a starting point. Choose a requirement and read the actual artifact it asks the reviewer to identify.",
@@ -565,7 +565,7 @@
         },
         {
           "id": "policy-coverage",
-          "title": "Review policy coverage across all six frameworks",
+          "title": "Review policy coverage across all seven frameworks",
           "route": "m365-operations/library/coverage",
           "path": "Microsoft 365 → Policies → Baseline Library → Current workspace coverage",
           "steps": [
@@ -2540,6 +2540,222 @@
           "steps": [
             "Open the purchased workspace capacity view and inspect its billing owner, quantity, purchase status and assignments. Compare any paid but unassigned capacity with the intended customer workspace.",
             "Review the underlying purchase record before a provisioning correction. Reopen the account breakdown afterward and check that recurring revenue and capacity are counted once."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "program-ftc-safeguards-16cfr314",
+      "title": "FTC Safeguards in detail",
+      "features": [
+        {
+          "id": "ftc-safeguards-16cfr314-dashboard",
+          "title": "FTC Safeguards dashboard",
+          "route": "frameworks/ftc-safeguards-16cfr314/dashboard",
+          "path": "Frameworks → FTC Safeguards → FTC Safeguards dashboard",
+          "steps": [
+            "Open FTC Safeguards for the selected client. Check the program scope and see which safeguards still need a decision.",
+            "Compare assessed items with approved reviews. Look for overdue work and stale reviews before you use these counts in a report."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-program",
+          "title": "Program scope",
+          "route": "frameworks/ftc-safeguards-16cfr314/program",
+          "path": "Frameworks → FTC Safeguards → Program scope",
+          "steps": [
+            "Identify the institution, covered activities and customer information in scope. Document who reviewed the decision and why.",
+            "If a limited exemption may apply, record its basis. Review the affected requirements individually and keep the other safeguards in scope."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-qi",
+          "title": "Qualified Individual",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_qi",
+          "path": "Frameworks → FTC Safeguards → Qualified Individual",
+          "steps": [
+            "Record who oversees the information security program, their appointment date and what qualifies them for the role.",
+            "For an external appointment, document senior oversight, retained responsibilities and how the provider protects this institution."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-inventory",
+          "title": "Information inventory",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_inventory",
+          "path": "Frameworks → FTC Safeguards → Information inventory",
+          "steps": [
+            "Describe one category of customer information. Identify the systems, locations and service providers that handle it.",
+            "Record the retention and disposal approach. Use descriptions and protected references, keeping actual customer records out of the inventory."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-wisp",
+          "title": "Written information security program (WISP)",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_wisp",
+          "path": "Frameworks → FTC Safeguards → Written information security program (WISP)",
+          "steps": [
+            "Start a version of the written security program. Set its effective date and describe the administrative, technical and physical safeguards.",
+            "Explain how the program addresses risks, provider oversight and incidents. Schedule the next review and capture changes in a new revision."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-library",
+          "title": "Requirements library",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_library",
+          "path": "Frameworks → FTC Safeguards → Requirements library",
+          "steps": [
+            "Open the requirements library and choose a citation to review. Read the assessment prompt and suggested supporting material.",
+            "Check how the requirement applies to this institution before recording an assessment. A crosswalk match alone cannot establish that a safeguard works."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-safeguard",
+          "title": "Safeguard assessments",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_safeguard",
+          "path": "Frameworks → FTC Safeguards → Safeguard assessments",
+          "steps": [
+            "Pick a safeguard and record its applicability, implementation and rationale. Link relevant evidence from this workspace.",
+            "Review the evidence period and scope before approval. A verified Microsoft setting can support a finding while leaving other work open."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-risk",
+          "title": "Risk assessments",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_risk",
+          "path": "Frameworks → FTC Safeguards → Risk assessments",
+          "steps": [
+            "Describe a threat to customer information, the criteria you used to evaluate it and the safeguards already in place.",
+            "Document the decision to mitigate or accept the risk, assign responsibility and schedule a reassessment when circumstances change."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-provider",
+          "title": "Service providers",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_provider",
+          "path": "Frameworks → FTC Safeguards → Service providers",
+          "steps": [
+            "Identify the provider and the services that involve customer information. Record the diligence review and contractual safeguards.",
+            "Check for contract gaps, link supporting records and schedule the next assessment based on the risk of this service."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-test",
+          "title": "Testing and monitoring",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_test",
+          "path": "Frameworks → FTC Safeguards → Testing and monitoring",
+          "steps": [
+            "Document what was monitored or tested, which systems were covered and when the activity occurred.",
+            "Record findings, link a sanitized results summary and schedule follow-up. Check that the testing approach fits the risks in scope."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-training",
+          "title": "Training",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_training",
+          "path": "Frameworks → FTC Safeguards → Training",
+          "steps": [
+            "Record the audience, training topic and completion period. Distinguish staff awareness from training for security personnel.",
+            "Link a summary of completion and identify gaps. Assign follow-up for missing training and set the next review date."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-incident",
+          "title": "Incidents and notification review",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_incident",
+          "path": "Frameworks → FTC Safeguards → Incidents and notification review",
+          "steps": [
+            "Record when the incident was discovered and what information may be affected. Keep personal details in the restricted incident system.",
+            "Escalate possible notification events immediately. Review the applicable deadline with counsel and track the decision here. Dakeeko does not file notices."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-policy",
+          "title": "Policies and procedures",
+          "route": "frameworks/ftc-safeguards-16cfr314/policy",
+          "path": "Frameworks → FTC Safeguards → Policies and procedures",
+          "steps": [
+            "Record a policy or procedure that supports this program. Identify the owner and explain which safeguard it addresses.",
+            "Link the current version, check the effective date and plan the next review. Confirm that implementation matches the written procedure."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-work",
+          "title": "Work schedule",
+          "route": "frameworks/ftc-safeguards-16cfr314/work",
+          "path": "Frameworks → FTC Safeguards → Work schedule",
+          "steps": [
+            "Use the work schedule to review upcoming obligations and overdue records for this client.",
+            "Open a priority item, confirm the responsible owner and review the next date. Revisit the schedule after updating the record."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-action",
+          "title": "All actions",
+          "route": "frameworks/ftc-safeguards-16cfr314/action",
+          "path": "Frameworks → FTC Safeguards → All actions",
+          "steps": [
+            "Create a follow-up action for a gap. Describe what must change, assign an owner and choose a due date.",
+            "Connect the action to its supporting records. Verify the result and attach evidence before requesting closure."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-review",
+          "title": "Awaiting approval",
+          "route": "frameworks/ftc-safeguards-16cfr314/review",
+          "path": "Frameworks → FTC Safeguards → Awaiting approval",
+          "steps": [
+            "Open a draft and check its scope, decisions and supporting evidence against the current program.",
+            "Approve only the revision you reviewed. If the scope or supporting material changes, check the affected records again."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-evidence",
+          "title": "Evidence",
+          "route": "frameworks/ftc-safeguards-16cfr314/evidence",
+          "path": "Frameworks → FTC Safeguards → Evidence",
+          "steps": [
+            "Find an artifact in the selected workspace and check the period, systems and safeguards it actually covers.",
+            "Reuse a relevant reference across programs in this client. Document the FTC conclusion separately and keep raw customer information out."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-history",
+          "title": "Review history",
+          "route": "frameworks/ftc-safeguards-16cfr314/history",
+          "path": "Frameworks → FTC Safeguards → Review history",
+          "steps": [
+            "Use the review history to trace a change to a program record. Check which revision was reviewed and when.",
+            "Compare that event with the current record before relying on an earlier approval. Reopen the review if the supporting facts have changed."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-ftc-annual",
+          "title": "Qualified Individual annual reports",
+          "route": "frameworks/ftc-safeguards-16cfr314/ftc_annual",
+          "path": "Frameworks → FTC Safeguards → Qualified Individual annual reports",
+          "steps": [
+            "Choose a reporting period, the Qualified Individual and the governing body or senior officer receiving the report.",
+            "Summarize program status, material risks, provider oversight, testing, incidents and recommendations. Record presentation of the report separately."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-reports",
+          "title": "Reports",
+          "route": "frameworks/ftc-safeguards-16cfr314/reports",
+          "path": "Frameworks → FTC Safeguards → Reports",
+          "steps": [
+            "Open reports and select the output that fits your review. Check the client, scope and reporting period before exporting.",
+            "Identify drafts, unresolved safeguards and exceptions. Share the reviewed report through an approved channel and retain evidence of delivery."
+          ]
+        },
+        {
+          "id": "ftc-safeguards-16cfr314-help",
+          "title": "FTC Safeguards help",
+          "route": "frameworks/ftc-safeguards-16cfr314/help",
+          "path": "Frameworks → FTC Safeguards → FTC Safeguards help",
+          "steps": [
+            "Start with program scope and the Qualified Individual, then inventory how the institution handles customer information.",
+            "Use the library to plan your assessment. Consult the rule and qualified advisers for decisions about coverage, exemptions and notification."
           ]
         }
       ]
