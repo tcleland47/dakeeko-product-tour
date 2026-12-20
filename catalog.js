@@ -2555,7 +2555,7 @@
           "path": "Frameworks → FTC Safeguards → FTC Safeguards dashboard",
           "steps": [
             "Open FTC Safeguards for the selected client. Check the program scope and see which safeguards still need a decision.",
-            "Compare assessed items with approved reviews. Look for overdue work and stale reviews before you use these counts in a report."
+            "Compare assessed items with approved reviews. Look for overdue work and stale reviews before you use these counts in a report. Only current approvals of implemented safeguards count toward implementation progress."
           ]
         },
         {
