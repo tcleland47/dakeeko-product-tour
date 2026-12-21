@@ -426,7 +426,7 @@
           "route": "m365-operations/overview",
           "path": "Microsoft 365 → Overview",
           "steps": [
-            "Open Microsoft 365 and select Connections. Choose the tenants that should be part of your task. Your workspace role determines which clients you can see.",
+            "Open Microsoft 365. On Overview, the arrow marks the next step for your connection. Use Open Devices & Users to check inventory, or select Connections and choose the tenants for your task. Your workspace role determines which clients you can see.",
             "Open Bulk operations. Under Standard jobs, choose Create shared mailbox or start from a guided workflow such as the no-JSON Session Lock starter. Enter a name and verified domain where required, review targets before confirming, and open History to check each result.",
             "In Devices & Users or Microsoft 365 Overview, inspect live Intune device telemetry (BitLocker encryption, Defender health and signature age, compliance, and sync freshness) and trigger remote Quick or Full Microsoft Defender scans on supported Windows devices.",
             "In a GCC High workspace, open Overview to review tenant readiness and evidence gaps. In either cloud, open Policies → Baselines & drift to compare Intune settings with the approved baseline.",
