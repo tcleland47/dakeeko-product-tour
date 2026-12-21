@@ -1,29 +1,29 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:02.720
+The result confirms a fifteen-minute timeout.
 
-00:00:02.400 --> 00:00:04.799
-Select History.
+00:00:02.908 --> 00:00:04.596
+No devices were targeted.
 
+00:00:04.991 --> 00:00:09.039
+Choose Review and update control to bring the result into
+the assessment.
 
-00:00:05.000 --> 00:00:07.176
-Recheck the same Session Lock policy.
+00:00:09.435 --> 00:00:11.436
+Note what still needs verification.
 
-00:00:07.330 --> 00:00:14.370
-Verify that the reported inactivity timeout is now 900 seconds and
-retain the before-and-after readings.
+00:00:11.623 --> 00:00:13.927
+Save the evidence and open the control.
 
-00:00:14.524 --> 00:00:18.130
-Link the reviewed result to control 3.1.10.
+00:00:14.323 --> 00:00:21.028
+For control three point one point ten, check device
+coverage and screen behavior before deciding the status.
 
-00:00:18.284 --> 00:00:23.788
-Check its other objectives, assignment scope and device evidence
-before deciding the assessment.
+00:00:21.424 --> 00:00:25.046
+Return to the policy result and select Recheck this
+finding.
 
-00:00:23.942 --> 00:00:27.611
-Reopen the control and preview the SSP or gap report.
-
-00:00:27.766 --> 00:00:33.184
-Report the scope actually verified and leave any unresolved
-enforcement question visible.
+00:00:25.442 --> 00:00:28.714
+The new comparison shows no remaining drift for this
+setting.

@@ -2,7 +2,7 @@
   if (typeof module === 'object' && module.exports) module.exports = data;
   else root.DakeekoTourCatalog = data;
 })(typeof window === 'undefined' ? globalThis : window, {
-  "version": "v2026.12.20",
+  "version": "v2026.12.21",
   "chapters": [
     {
       "id": "workspace",
@@ -649,33 +649,42 @@
       "features": [
         {
           "id": "lock-observe",
-          "title": "Find the 600-second drift",
-          "route": "m365-operations/current",
-          "path": "Microsoft 365 → Policies → Current policies → Session Lock",
+          "title": "Session Lock — Find the policy drift",
+          "route": "m365-operations/drift",
+          "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
-            "In the worked example, the client approved a 900-second inactivity limit for its Windows session lock. The current read shows 600 seconds. Confirm the tenant, policy identifier and approved baseline version before comparing values.",
-            "Open the assignments and affected-device information. An unassigned lab policy can demonstrate a configuration correction. Device enforcement requires separate assignment and device evidence."
+            "In Microsoft 365, open Policies, then Baselines and drift.",
+            "Check the workspace and the last sync. This client approved a fifteen-minute lock after inactivity.",
+            "The Windows policy allows thirty minutes. Choose Review fix to compare the two values.",
+            "The recorded timeout is eighteen hundred seconds. The approved target is nine hundred.",
+            "Select Continue to live target to check the policy in Intune."
           ]
         },
         {
           "id": "lock-approve",
-          "title": "Review and restore 900 seconds",
+          "title": "Session Lock — Approve the 15-minute timeout",
           "route": "m365-operations/policies",
-          "path": "Policy Drift → Review fix → Prepare exact review",
+          "path": "Microsoft 365 → Policies → Intune policies → Fix policy drift",
           "steps": [
-            "Open the drift finding for the same policy and continue to its live target. Verify the current 600-second setting, the proposed 900-second value, the tenant and the assignment scope.",
-            "Record the reason, prepare the exact review and obtain the required approval. Run the approved change once and inspect the recorded result. If the result is uncertain, re-read the policy before retrying."
+            "Check the tenant, then select the matching Session Lock policy.",
+            "Enter the reason and choose Prepare exact review. The policy stays unchanged during review.",
+            "The proposal changes only the timeout, from thirty minutes to fifteen. Existing assignments stay in place.",
+            "This example policy is unassigned. Check the scope before selecting Approve this exact change.",
+            "Then select Run approved change."
           ]
         },
         {
           "id": "lock-evidence",
-          "title": "Recheck control 3.1.10 and report the outcome",
-          "route": "m365-operations/history",
-          "path": "Microsoft 365 → History → Control 3.1.10",
+          "title": "Session Lock — Verify the result and save evidence",
+          "route": "m365-operations/drift",
+          "path": "Policy change result → Review and update control → Baselines & drift",
           "steps": [
-            "Recheck the same Session Lock policy. Verify that the reported inactivity timeout is now 900 seconds and retain the before-and-after readings.",
-            "Link the reviewed result to control 3.1.10. Check its other objectives, assignment scope and device evidence before deciding the assessment.",
-            "Reopen the control and preview the SSP or gap report. Report the scope actually verified and leave any unresolved enforcement question visible."
+            "The result confirms a fifteen-minute timeout. No devices were targeted.",
+            "Choose Review and update control to bring the result into the assessment.",
+            "Note what still needs verification. Save the evidence and open the control.",
+            "For control three point one point ten, check device coverage and screen behavior before deciding the status.",
+            "Return to the policy result and select Recheck this finding.",
+            "The new comparison shows no remaining drift for this setting."
           ]
         }
       ]
