@@ -1,33 +1,33 @@
 WEBVTT
 
-00:00:00.320 --> 00:00:09.173
+00:00:00.320 --> 00:00:08.292
 In Microsoft 365, open Policies and the Baseline Library.
 Select Microsoft 365 cloud.
 
-00:00:09.558 --> 00:00:16.462
+00:00:08.683 --> 00:00:14.209
 Use Essential for this comparison.
 To save your own checks, start with Customize a copy.
 
-00:00:16.850 --> 00:00:22.734
+00:00:14.600 --> 00:00:19.132
 Choose clients, select the two demo
 tenants, and click Compare cloud settings.
 
-00:00:23.142 --> 00:00:30.665
+00:00:19.517 --> 00:00:24.928
 Each client gets a separate report.
 Nothing has changed yet. Expand Northwind’s checks.
 
-00:00:31.058 --> 00:00:38.531
+00:00:25.308 --> 00:00:31.614
 At Northwind, anyone can invite guests.
 Select Review tenant change to see the proposed restriction.
 
-00:00:38.933 --> 00:00:46.031
+00:00:32.017 --> 00:00:38.475
 Check the tenant and both values. Only admins and
 guest inviters would be able to send invitations.
 
-00:00:46.433 --> 00:00:53.007
+00:00:38.892 --> 00:00:44.324
 With client approval, enter the reason, confirm
 the tenant, and select Apply and verify.
 
-00:00:53.392 --> 00:01:01.540
+00:00:44.725 --> 00:00:51.800
 History confirms the change. Compare again to refresh the
 other checks, then review evidence in the client workspace.

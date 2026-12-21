@@ -1,14 +1,16 @@
 WEBVTT
 
-00:00:00.250 --> 00:00:02.926
-Document what was monitored or tested, which systems
+00:00:00.250 --> 00:00:02.481
+Document what was monitored or tested,
 
-00:00:02.926 --> 00:00:05.243
-were covered and when the activity occurred.
+00:00:02.481 --> 00:00:05.703
+which systems were covered
+and when the activity occurred.
 
-00:00:05.563 --> 00:00:09.972
-Record findings, link a sanitized results summary and schedule
-follow-up.
+00:00:06.023 --> 00:00:10.787
+Record findings, link a sanitized
+results summary and schedule follow-up.
 
-00:00:09.972 --> 00:00:13.416
-Check that the testing approach fits the risks in scope.
+00:00:10.977 --> 00:00:13.728
+Check that the testing approach
+fits the risks in scope.

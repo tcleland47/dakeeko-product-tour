@@ -1,33 +1,35 @@
 WEBVTT
 
-00:00:00.300 --> 00:00:08.507
+00:00:00.300 --> 00:00:08.705
 In Microsoft 365, open Policies, then Baseline Library. Start with
 Essential and select Customize a copy.
 
-00:00:08.957 --> 00:00:16.610
+00:00:09.155 --> 00:00:15.848
 Give your standard a name. Here we'll keep session lock and Windows
 Firewall. Save the baseline to your private library.
 
-00:00:17.060 --> 00:00:24.458
+00:00:16.298 --> 00:00:23.505
 Select Deploy Security Baseline. Choose your clients, then select Sync
 and Compare to check each tenant's live settings.
 
-00:00:24.908 --> 00:00:34.076
-Review the differences. Only missing settings can move forward. Existing
-values stay in place, and incomplete inventories are held for review.
+00:00:23.955 --> 00:00:32.588
+Review the differences. Only missing settings can move forward.
+Existing values stay in place, and incomplete inventories are held for
+review.
 
-00:00:34.526 --> 00:00:42.794
+00:00:33.038 --> 00:00:41.064
 Choose a small pilot group for the first client. Check the verified
 device count. You can leave another client's policy unassigned.
 
-00:00:43.244 --> 00:00:51.432
+00:00:41.514 --> 00:00:49.806
 Check the proposed values for each client. Confirm the scope, licensing
 and recovery access, then enter a reason for the change.
 
-00:00:51.882 --> 00:00:58.430
+00:00:50.256 --> 00:00:57.175
 Acknowledge the review and save the rollout for approval. This queues
 the plan without sending changes to Microsoft.
 
-00:00:58.880 --> 00:01:08.738
-Open the review. Prepare and approve the policy copies first. Assignment
-needs separate approval. After the pilot, verify the device results.
+00:00:57.625 --> 00:01:06.713
+Open the review. Prepare and approve the policy copies first.
+Assignment needs separate approval. After the pilot, verify the device
+results.
