@@ -4,7 +4,7 @@ window.DakeekoTourMediaRevisions = {
   "checklist": "731402df08121d51",
   "level": "db241517eb2dac45",
   "search": "5daf33df5bf7be60",
-  "demo": "bef11f07ffd30c50",
+  "demo": "e99bced6eeb93aaf",
   "assets": "cfa6244044640302",
   "email-dns": "3d54127455a76eda",
   "asset-controls": "a1f0958cc8f32335",

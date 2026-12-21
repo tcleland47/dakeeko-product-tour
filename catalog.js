@@ -62,12 +62,21 @@
         },
         {
           "id": "demo",
-          "title": "Use Help and the fictional demo",
+          "title": "Run an MSP walkthrough with fictional clients",
+          "path": "Website → Try interactive demo   ·   In the app → Help → Full application demo",
           "route": "guide",
-          "path": "Help → Step-by-Step Platform How-To Playbooks",
           "steps": [
-            "In Help, filter the playbooks by a task such as evidence or Intune. Expand a guide and use its buttons to open the feature.",
-            "To rehearse a workflow, launch the full application demo and check the demonstration banner. Use the tour’s chapter links to share the same starting point with a colleague."
+            "On the homepage, select Try interactive demo. No signup or trial is required.",
+            "The MSP walkthrough opens with fictional clients. Close the walkthrough to explore the full demo, or exit to clear your session.",
+            "In Help, open the full application demo and select MSP walkthrough. Choose a fictional client or connect the sample tenant.",
+            "In Baselines, name your standard, choose Windows settings and select clients. Compare them before creating any policies.",
+            "Review the comparison. Create only the missing policies, then approve the pilot separately for each client.",
+            "Inspect the device results. Fix issues and recheck to collect fresh evidence.",
+            "Open Evidence to compare the original receipt with the new one. Review supporting controls without changing assessment scores.",
+            "In Microsoft 365, review a difference, confirm the fix and check the result for this client.",
+            "In Incidents, claim the case and investigate. Contain the incident, then resolve it after checking the response.",
+            "Keep internal notes private. Review the client update and approve the exact wording for the report.",
+            "Check the selected client and download the sample PDF. Exit the demo to clear the session."
           ]
         }
       ]

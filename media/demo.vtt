@@ -1,19 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Help.
+00:00:00.250 --> 00:00:03.246
+On the homepage, select Try interactive demo.
 
+00:00:03.433 --> 00:00:05.603
+No signup or trial is required.
 
-00:00:02.600 --> 00:00:06.696
-In Help, filter the playbooks by a task such as evidence or Intune.
+00:00:05.999 --> 00:00:09.237
+The MSP walkthrough opens with fictional clients.
 
-00:00:06.850 --> 00:00:10.050
-Expand a guide and use its buttons to open the feature.
+00:00:09.424 --> 00:00:13.761
+Close the walkthrough to explore the full demo, or exit to
+clear your session.
 
-00:00:10.204 --> 00:00:15.495
-To rehearse a workflow, launch the full application demo and check the
-demonstration banner.
+00:00:14.157 --> 00:00:18.690
+In Help, open the full application demo and select MSP
+walkthrough.
 
-00:00:15.649 --> 00:00:19.553
-Use the tour’s chapter links to share the same starting point with a
-colleague.
+00:00:18.877 --> 00:00:21.865
+Choose a fictional client or connect the sample tenant.
+
+00:00:22.261 --> 00:00:26.644
+In Baselines, name your standard, choose Windows settings
+and select clients.
+
+00:00:26.831 --> 00:00:29.212
+Compare them before creating any policies.
+
+00:00:29.608 --> 00:00:30.930
+Review the comparison.
+
+00:00:31.118 --> 00:00:35.888
+Create only the missing policies, then approve the pilot
+separately for each client.
+
+00:00:36.283 --> 00:00:37.947
+Inspect the device results.
+
+00:00:38.134 --> 00:00:41.084
+Fix issues and recheck to collect fresh evidence.
+
+00:00:41.480 --> 00:00:45.146
+Open Evidence to compare the original receipt with the new
+one.
+
+00:00:45.333 --> 00:00:48.867
+Review supporting controls without changing assessment
+scores.
+
+00:00:49.262 --> 00:00:55.590
+In Microsoft 365, review a difference, confirm the fix and
+check the result for this client.
+
+00:00:55.985 --> 00:00:58.562
+In Incidents, claim the case and investigate.
+
+00:00:58.749 --> 00:01:02.471
+Contain the incident, then resolve it after checking the
+response.
+
+00:01:02.867 --> 00:01:04.561
+Keep internal notes private.
+
+00:01:04.749 --> 00:01:08.595
+Review the client update and approve the exact wording for
+the report.
+
+00:01:08.991 --> 00:01:12.627
+Check the selected client and download the sample PDF.
+
+00:01:12.815 --> 00:01:14.730
+Exit the demo to clear the session.
