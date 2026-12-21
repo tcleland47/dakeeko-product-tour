@@ -1,14 +1,35 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.938
-Start on the refreshed SOC v2 Overview to check top KPI tiles, active feed
-health, and the 3-step Quick-Start guide when onboarding a client.
+00:00:00.250 --> 00:00:02.219
+Start in Security Operations.
 
-00:00:10.388 --> 00:00:19.226
-In the Incident Inbox, scan severity pills and SLA age badges, then click
-inline Claim to take ownership directly from the queue.
+00:00:02.406 --> 00:00:07.247
+Check the client name, then compare urgent incidents with
+the number of feeds reporting.
 
-00:00:19.676 --> 00:00:30.768
-Inside the case, follow the 5 response playbook checklists, inspect Intune
-and Endpoint Agent device context, and use Block or offboard user when
-needed.
+00:00:07.643 --> 00:00:09.890
+Sort the incident inbox by severity.
+
+00:00:10.078 --> 00:00:14.787
+Check the source and response timer before selecting Claim
+on an unassigned case.
+
+00:00:15.183 --> 00:00:17.337
+Open the case to confirm you’re the owner.
+
+00:00:17.524 --> 00:00:21.674
+Check the next action and read the timeline before
+investigating further.
+
+00:00:22.070 --> 00:00:29.536
+Under Affected device, compare the hostname and Intune
+compliance with the latest report from the Dakeeko
+Endpoint Agent.
+
+00:00:29.931 --> 00:00:33.300
+Choose the matching playbook and check only completed
+steps.
+
+00:00:33.488 --> 00:00:37.215
+Copy them to the note, then review and save the internal
+entry.

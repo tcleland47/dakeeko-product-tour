@@ -1,13 +1,33 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.398
-Open the simplified Endpoint Baseline card to check the Draft or Approved
-status pill, full-width version selector, and date-only effective date.
+00:00:00.250 --> 00:00:04.178
+Check the active version and compare it against live
+Intune settings.
 
-00:00:09.848 --> 00:00:18.815
-Review the plain-English settings summary above Advanced JSON baseline
-values, then click Approve and Activate Baseline or Save Draft.
+00:00:04.366 --> 00:00:08.558
+If collection is incomplete, sync again before
+interpreting the results.
 
-00:00:19.265 --> 00:00:27.388
-Once approved, the pill turns emerald and Compare Against Live appears so
-you can run a read-only check against the latest Intune sync.
+00:00:08.953 --> 00:00:14.269
+In Compliance Automation, the Deployment package also has
+a Sync and Compare button.
+
+00:00:14.456 --> 00:00:16.463
+Use it when settings are marked Unknown.
+
+00:00:16.859 --> 00:00:21.201
+Here, the live timeout is thirty minutes and the approved
+value is fifteen.
+
+00:00:21.389 --> 00:00:25.115
+Expand Evidence needed to see what still needs
+verification.
+
+00:00:25.511 --> 00:00:28.343
+Only eligible missing settings can be selected.
+
+00:00:28.530 --> 00:00:31.321
+Review them before creating an unassigned policy.
+
+00:00:31.508 --> 00:00:33.203
+Assign a pilot group separately.

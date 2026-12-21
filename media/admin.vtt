@@ -1,17 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Open in Dakeeko ↗.
+00:00:00.250 --> 00:00:04.542
+Platform administrators can open Account Directory and
+select an account.
 
+00:00:04.729 --> 00:00:08.648
+Check the billing owner, role, and workspace before making
+changes.
 
-00:00:02.600 --> 00:00:11.880
-Platform administrators open Account Directory, select the exact user
-or billing owner, and review role, recent sign-ins and workspace
-relationships.
+00:00:09.044 --> 00:00:12.491
+For an eligible direct account, select Custom Pricing.
 
-00:00:12.034 --> 00:00:14.744
-Distinguish a fresh sign-in from an app reopen.
+00:00:12.678 --> 00:00:16.896
+Verify the owner’s email before entering an approved
+first-year offer.
 
-00:00:14.898 --> 00:00:21.276
-Verify the account and organization before investigating access or
-correcting a provisioning issue.
+00:00:17.292 --> 00:00:20.223
+Enter the monthly rate and check the annual equivalent.
+
+00:00:20.410 --> 00:00:23.952
+The offer applies to the first framework in the primary
+workspace.
+
+00:00:24.348 --> 00:00:27.806
+Review the regular rate and any additional workspace
+charges.
+
+00:00:27.994 --> 00:00:32.201
+Saving makes the offer available at checkout without
+starting paid service.

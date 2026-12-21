@@ -1,13 +1,32 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.413
-Open Monitoring coverage to inspect enrolled sources, Syncro and Endpoint
-Agent roll-ups, and worker heartbeat freshness for the workspace.
+00:00:00.250 --> 00:00:03.393
+Administrators see Quick-start when no feeds are active.
 
-00:00:09.863 --> 00:00:19.701
-Configure Teams, Slack, or generic HTTPS webhook alerting with post-commit
-notifications, and manage alert suppression rules to cut known noise.
+00:00:03.581 --> 00:00:07.088
+Select Open coverage to choose a source for this
+workspace.
 
-00:00:20.151 --> 00:00:29.643
-Enable opt-in app-only certificate authentication for continuous 24/7
-Defender alert polling across both Commercial and GCC High tenants.
+00:00:07.484 --> 00:00:16.769
+Expand automatic collection, confirm the connected
+provider and tenant, then authorize read-only collection
+before choosing Enable collection.
+
+00:00:17.165 --> 00:00:21.484
+Once feeds are running, compare each receipt time with its
+expected interval.
+
+00:00:21.672 --> 00:00:23.734
+A late feed needs investigation.
+
+00:00:24.129 --> 00:00:26.147
+Check paging and webhook alerting.
+
+00:00:26.334 --> 00:00:31.617
+Confirm the destination and minimum severity before
+sending a test alert to your team.
+
+00:00:32.013 --> 00:00:39.910
+For an approved exception, choose a specific source, enter
+the exact alert text to match, and record the reason and
+expiration.

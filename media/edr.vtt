@@ -1,28 +1,35 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Integrations.
+00:00:00.250 --> 00:00:04.352
+In Devices and Users, open Agent fleet and offline import.
 
+00:00:04.540 --> 00:00:06.970
+Confirm you are in the correct client workspace.
 
-00:00:02.600 --> 00:00:07.677
-Open Connect an evidence source and choose the supported provider or
-custom event format.
+00:00:07.366 --> 00:00:09.888
+Check the signed release and publisher details.
 
-00:00:07.832 --> 00:00:12.312
-Keep the source bound to the intended workspace and verify a test
-delivery.
+00:00:10.076 --> 00:00:15.226
+Choose the Windows installer for a pilot or the Intune
+package for managed deployment.
 
-00:00:12.466 --> 00:00:17.714
-Review CrowdStrike, SentinelOne or another configured source in its
-available workflow.
+00:00:15.622 --> 00:00:19.101
+Use a workspace enrollment token for managed devices.
 
-00:00:17.868 --> 00:00:23.692
-For Jamf or Intune configuration comparisons, check the baseline and
-affected devices.
+00:00:19.288 --> 00:00:23.089
+Keep it in a protected store and revoke it when enrollment
+finishes.
 
-00:00:23.846 --> 00:00:27.878
-Inspect the received event and its mapped observation in the review
-queue.
+00:00:23.485 --> 00:00:28.572
+For a disconnected device, choose its offline bundle here
+and select Import bundle.
 
-00:00:28.032 --> 00:00:31.339
-A delivery alone does not determine a control’s status.
+00:00:28.760 --> 00:00:31.443
+Review the result before relying on the evidence.
+
+00:00:31.839 --> 00:00:34.347
+Back in the fleet, select Stale or Offline.
+
+00:00:34.535 --> 00:00:38.491
+Check the last report time before following up on a
+missing device.

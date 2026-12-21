@@ -1,20 +1,18 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Team.
+00:00:00.250 --> 00:00:03.841
+To sign in by email, use the address on your invitation.
 
+00:00:04.028 --> 00:00:06.890
+Enter your password, then choose Sign in with Email.
 
-00:00:02.600 --> 00:00:07.869
-Use the sign-in method associated with your account and complete any
-verification prompt.
+00:00:07.286 --> 00:00:12.753
+When prompted, enter the six-digit code from your email
+and select Verify sign-in code.
 
-00:00:08.024 --> 00:00:11.821
-Confirm the expected account and workspace before opening records.
+00:00:13.149 --> 00:00:18.641
+If you already registered a passkey, choose Sign in with a
+passkey and follow your device prompt.
 
-00:00:11.975 --> 00:00:17.351
-If a program is missing, check the invitation, workspace selection and
-role with its owner.
-
-00:00:17.505 --> 00:00:22.988
-For Microsoft consent errors, confirm the tenant and cloud in the
-connection setup separately.
+00:00:18.829 --> 00:00:21.069
+Check the workspace name after signing in.

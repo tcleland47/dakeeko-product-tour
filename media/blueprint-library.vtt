@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.913
+From Management, provider owners and administrators open
+Baseline library.
+
+00:00:05.101 --> 00:00:09.220
+Choose Create baseline to define a reusable company
+standard.
+
+00:00:09.616 --> 00:00:15.308
+Start with the guided checklist, an approved tenant,
+Microsoft exports, or Dakeeko defaults.
+
+00:00:15.495 --> 00:00:17.856
+Review the draft for client-specific settings.
+
+00:00:18.251 --> 00:00:20.300
+Choose Assign clients on your blueprint.
+
+00:00:20.488 --> 00:00:23.177
+Select the workspaces, then save assignments.
+
+00:00:23.365 --> 00:00:26.862
+This sets up comparisons without deploying any policies.
+
+00:00:27.258 --> 00:00:30.126
+After syncing each client, select Validate all.
+
+00:00:30.313 --> 00:00:33.892
+Here, every checked setting matches, but one was never
+collected.
+
+00:00:34.080 --> 00:00:35.106
+Review that gap.

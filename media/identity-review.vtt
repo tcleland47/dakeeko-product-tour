@@ -1,21 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select GCC High Center.
+00:00:00.250 --> 00:00:02.982
+Open Results and review Identity Governance.
 
+00:00:03.169 --> 00:00:07.286
+If consent is missing, resolve that first so you can
+evaluate access.
 
-00:00:02.600 --> 00:00:06.845
-Review the current user and privileged-role inventory in the connected
-tenant.
+00:00:07.682 --> 00:00:11.045
+In Devices and Users, find the person under Users.
 
-00:00:07.000 --> 00:00:12.312
-Compare accounts, groups and authentication coverage with the expected
-roles and boundary.
+00:00:11.232 --> 00:00:15.958
+Confirm their sign-in address, then choose Review
+authentication to check their methods.
 
-00:00:12.466 --> 00:00:17.692
-During an offboarding review, identify the specific account and any
-remaining access.
+00:00:16.354 --> 00:00:20.966
+For a departing employee, choose Offboard user to review
+the proposed action.
 
-00:00:17.846 --> 00:00:23.457
-Record the reviewed action, verify the resulting state again, and
-retain supporting evidence.
+00:00:21.154 --> 00:00:24.056
+Recheck access afterward and retain the result.

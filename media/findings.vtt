@@ -1,24 +1,34 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Integrations.
+00:00:00.250 --> 00:00:02.678
+Open Items to Review in Integrations.
 
+00:00:02.865 --> 00:00:07.422
+Filter by provider or severity to narrow the queue to a
+specific issue.
 
-00:00:02.600 --> 00:00:08.616
-Pick a finding and read the observed setting, expected condition,
-collection time and affected scope.
+00:00:07.817 --> 00:00:11.391
+Compare the latest sign-in coverage with the control
+requirement.
 
-00:00:08.770 --> 00:00:11.949
-Open its source details when the summary is insufficient.
+00:00:11.578 --> 00:00:15.327
+Check the collection time and account for documented
+exceptions.
 
-00:00:12.103 --> 00:00:16.754
-Use Review in control to compare the observation with the saved
-assessment.
+00:00:15.723 --> 00:00:17.237
+Expand the source details.
 
-00:00:16.908 --> 00:00:21.708
-Attach the snapshot as evidence or document the reason for an
-assessment change.
+00:00:17.424 --> 00:00:22.679
+Check which evidence to retain and what the Microsoft
+observation leaves unverified.
 
-00:00:21.862 --> 00:00:26.150
-Confirm any missing companion evidence before marking an objective
-met.
+00:00:23.075 --> 00:00:29.332
+Choose Review in control to compare the observation with
+the saved assessment and collect any missing proof.
+
+00:00:29.728 --> 00:00:32.342
+Save the finding to the control as evidence.
+
+00:00:32.530 --> 00:00:36.619
+You can update the assessment separately once the evidence
+supports a change.

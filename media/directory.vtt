@@ -1,22 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:03.548
+In Connections, select the client under Managed tenants.
 
-00:00:02.400 --> 00:00:04.799
-Select Clients.
+00:00:03.736 --> 00:00:07.618
+Check the company name and cloud before opening Bulk
+operations.
 
+00:00:08.014 --> 00:00:13.334
+Open Tenant checks and expand Inspect tenant details
+without a baseline comparison.
 
-00:00:05.000 --> 00:00:09.160
-Select one connected tenant and open its available directory view.
+00:00:13.521 --> 00:00:14.934
+These checks are read-only.
 
-00:00:09.314 --> 00:00:14.264
-Search for the intended account or mailbox and verify its domain and
-identity.
+00:00:15.330 --> 00:00:18.582
+Select a directory role or mailbox forwarding check.
 
-00:00:14.418 --> 00:00:19.815
-For a change, switch to the supported Operations job and review the
-target and parameters.
-
-00:00:19.969 --> 00:00:24.406
-Return to the directory or run history to verify the specific result.
+00:00:18.770 --> 00:00:22.752
+Confirm the client and review the results before planning
+any changes.

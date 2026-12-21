@@ -1,21 +1,33 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Security Operations.
+00:00:00.250 --> 00:00:02.864
+Before changing shifts, open a case you own.
 
+00:00:03.051 --> 00:00:05.798
+Confirm the next action, then select Hand off.
 
-00:00:02.600 --> 00:00:07.357
-Open the case and record the handoff with the receiving operator and
-outstanding work.
+00:00:06.194 --> 00:00:08.703
+Describe what the next analyst should verify.
 
-00:00:07.512 --> 00:00:09.389
-The recipient accepts the handoff.
+00:00:08.891 --> 00:00:13.502
+Choose the receiving operator and select Save action to
+request the handoff.
 
-00:00:09.543 --> 00:00:12.615
-Prepare a client update and review what will be published.
+00:00:13.898 --> 00:00:20.997
+The receiving analyst opens My handoffs, reviews the
+outstanding work, and selects Accept handoff to take
+ownership.
 
-00:00:12.769 --> 00:00:16.161
-Check the published view separately from internal analyst notes.
+00:00:21.393 --> 00:00:23.028
+Choose Draft client update.
 
-00:00:16.315 --> 00:00:19.921
-Resolve the case after documenting the outcome and evidence.
+00:00:23.215 --> 00:00:28.983
+Edit the summary for the customer, remove internal notes,
+then select Save action and confirm.
+
+00:00:29.379 --> 00:00:32.116
+Check the timeline for the customer-visible entry.
+
+00:00:32.303 --> 00:00:37.348
+Keep technical details internal and record a resolution
+once the work is complete.

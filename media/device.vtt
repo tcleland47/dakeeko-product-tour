@@ -1,25 +1,28 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:05.076
+Select the Windows device and verify its workspace, name
+and latest check-in.
 
-00:00:02.400 --> 00:00:04.799
-Select Current policies.
+00:00:05.263 --> 00:00:08.637
+Review the saved inventory alongside the Intune report.
 
+00:00:09.032 --> 00:00:10.179
+Open Security.
 
-00:00:05.000 --> 00:00:09.437
-Open the policy and select Explain on a device for a supported
-setting.
+00:00:10.367 --> 00:00:16.799
+Compare Defender and Intune reports, including scan times,
+signature versions and real-time protection.
 
-00:00:09.592 --> 00:00:14.178
-Search for the exact Intune device name and confirm the device
-identifier.
+00:00:17.195 --> 00:00:21.394
+On an eligible device, select Run quick scan or Run full
+scan.
 
-00:00:14.332 --> 00:00:17.916
-Check group membership, assignments and returned policy status.
+00:00:21.581 --> 00:00:24.257
+Review the device and tenant before confirming.
 
-00:00:18.070 --> 00:00:21.313
-If reporting is unavailable, retain that limitation.
+00:00:24.652 --> 00:00:26.885
+Check Activity and evidence for the result.
 
-00:00:21.467 --> 00:00:23.643
-Recheck after the next device report.
+00:00:27.072 --> 00:00:30.082
+A request can be acknowledged before the scan finishes.

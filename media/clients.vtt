@@ -1,25 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:02.887
+On Connections, scroll to Managed tenants.
 
-00:00:02.400 --> 00:00:04.799
-Select Clients.
+00:00:03.074 --> 00:00:06.888
+Search by company or domain, and check the cloud for each
+client.
 
+00:00:07.284 --> 00:00:08.869
+Select the intended tenant.
 
-00:00:05.000 --> 00:00:12.253
-Open Clients, confirm who owns the workspace, and inspect each
-customer’s tenant ID, cloud and connection state.
+00:00:09.057 --> 00:00:13.083
+Check the domain and connection status before including it
+in a task.
 
-00:00:12.408 --> 00:00:15.330
-Select only the clients that belong in the current task.
+00:00:13.479 --> 00:00:14.935
+Review the selected count.
 
-00:00:15.484 --> 00:00:19.943
-Use the client connection or the supported partner relationship for
-that tenant.
-
-00:00:20.097 --> 00:00:23.105
-Verify its readiness before opening Operations.
-
-00:00:23.259 --> 00:00:26.118
-Recheck the selection after switching workspaces.
+00:00:15.123 --> 00:00:20.792
+Choose task opens Bulk operations, where you can select
+the appropriate job or tenant check.

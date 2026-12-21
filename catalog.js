@@ -83,9 +83,19 @@
           "path": "Microsoft 365 → Connections → Sync · Devices & Users → Asset inventory tools",
           "steps": [
             "Open Microsoft 365 → Connections in the client workspace. Confirm the tenant and select Sync to collect Intune devices and Entra users.",
-            "Open Devices & Users. Search for a device or user and inspect live Intune telemetry including BitLocker encryption, Defender protection and signature age, compliance state, and last sync freshness. Expand Asset inventory tools to select synced devices for import into the workspace inventory.",
-            "For Windows systems outside Intune, open Agent fleet & offline import. Check the workspace, choose the signed Dakeeko Endpoint Agent installer or an offline JSON bundle, and verify the device report before linking an asset.",
-            "Choose the import scope, whether the device handles controlled unclassified information, and its location. Select Import selected to bring the device into the workspace inventory. For other assets, use Add Asset or Bulk Upload CSV."
+            "In Devices & Users, open Asset inventory tools. Check synced device and user matches, then select the intended records.",
+            "Choose the import scope, whether the device handles controlled unclassified information, and its location. Choose Import selected. Other assets can use Add Asset or Bulk Upload CSV."
+          ]
+        },
+        {
+          "id": "email-dns",
+          "title": "Check email DNS and save evidence",
+          "route": "assets",
+          "path": "Devices & Users → Email DNS check",
+          "steps": [
+            "In Devices & Users, check the workspace and open Email DNS check.",
+            "Enter a domain and optional DKIM selector, then choose Check DNS.",
+            "Review SPF, DMARC and DKIM. Here, the DMARC policy is set to monitoring only. Select Save DNS proof to Evidence Library to keep the snapshot."
           ]
         },
         {
@@ -267,21 +277,20 @@
           "route": "reports/gap-assessment",
           "path": "Reports → Gap Assessment",
           "steps": [
-            "Open the inline Gap Assessment v2 workspace to see your live SPRS score, compliance percentage, and separate Not Met vs. Unassessed counts so unreviewed controls are distinct from confirmed failures.",
-            "Click any of the 14 family tiles to filter findings, use the live search bar and status chips (High, Not Met, Partial, Unassessed, AI Reviewed), and switch the remediation effort toggle between All and Assessed controls.",
-            "Review structured remediation steps with dedicated Evidence to attach strips, and use Open Control, Link Evidence, or Create POA&M directly on each card. Choose Executive Summary, Assessed Gaps Only, or Full 110 Controls from the PDF export dropdown to download a white-label report."
+            "Open Reports → Gap Assessment. In Gap Assessment v2, compare SPRS and compliance, then distinguish Not Met controls from those still Unassessed.",
+            "Choose a family and filter by status, severity, or AI review. Switch the effort estimate to Assessed to focus on findings already reviewed.",
+            "Read the remediation steps and evidence request on each card. Open the control, link evidence, or create a POA&M to track the work."
           ]
         },
         {
           "id": "library",
           "title": "Upload, link and download evidence",
           "route": "evidence-library",
-          "path": "Compliance → Evidence Library",
+          "path": "Compliance → Evidence Library → AI Scan Unlinked",
           "steps": [
-            "Open Evidence Library below Control List. On mobile look under More. Upload once in the workspace where the evidence belongs, preview the original, and use the link icon to attach it to a control.",
-            "Use live search with All / Unlinked / Linked filters, click Scan with AI on individual files, or run AI Scan Unlinked to map new uploads to controls and assessment objectives. Review every suggested mapping before approving changes.",
-            "Choose Download all (ZIP), or select files for Download selected (ZIP). Use Analysis history to review saved analyzer results.",
-            "Open a Microsoft policy observation to preview its saved status, scope and verification time. Use Policy coverage in the client workspace to see current findings and remaining checks."
+            "Open Evidence Library in the client workspace. Upload a file once, preview the original and use the link icon to attach it to a control.",
+            "Filter by Unlinked or search by filename. Choose Scan with AI for one file, or AI Scan Unlinked for a batch. Review the suggested mappings and missing evidence before applying changes.",
+            "Use Analysis history to revisit the results. Select files for Download selected (ZIP), or use Download all (ZIP) for the whole library."
           ]
         },
         {
@@ -311,9 +320,10 @@
           "route": "integrations",
           "path": "Integrations → Items to Review",
           "steps": [
-            "Pick a finding and read the observed setting, expected condition, collection time and affected scope. Open its source details when the summary is insufficient.",
-            "Use Review in control to compare the observation with the saved assessment. Attach the snapshot as evidence or document the reason for an assessment change.",
-            "Confirm any missing companion evidence before marking an objective met."
+            "In Integrations, open Items to Review. Filter current findings by provider, severity or action and look for the affected control.",
+            "Compare the latest tenant observations with the control requirement. Check when the data was collected, what was in scope and which exceptions apply.",
+            "Open manual steps and source details. Choose Review in control to check the assessment objectives and supporting evidence before making a decision.",
+            "To prepare implementation notes, filter the Microsoft 365 results first. When Generate notes for all mapped findings is available, check the count shown for the current view before continuing."
           ]
         },
         {
@@ -422,19 +432,13 @@
       "features": [
         {
           "id": "m365-walkthrough",
-          "title": "Microsoft 365 Operations walkthrough",
+          "title": "Review Microsoft 365 coverage and choose the next step",
           "route": "m365-operations/overview",
           "path": "Microsoft 365 → Overview",
           "steps": [
-            "Open Microsoft 365. On Overview, the primary button shows the next step for your connection. Once connected, use Open Devices & Users to check inventory, or select Connections and choose the tenants for your task. Your workspace role determines which clients you can see.",
-            "Open Bulk operations. Under Standard jobs, choose Create shared mailbox or start from a guided workflow such as the no-JSON Session Lock starter. Enter a name and verified domain where required, review targets before confirming, and open History to check each result.",
-            "In Devices & Users or Microsoft 365 Overview, inspect live Intune device telemetry (BitLocker encryption, Defender health and signature age, compliance, and sync freshness) and trigger remote Quick or Full Microsoft Defender scans on supported Windows devices.",
-            "In a GCC High workspace, open Overview to review tenant readiness and evidence gaps. In either cloud, open Policies → Baselines & drift to compare Intune settings with the approved baseline.",
-            "In Policies → Baselines & drift, open the Intune baseline and find Session Lock. This sample tenant reports five minutes. Its approved baseline is fifteen minutes. Select Review fix to inspect the difference.",
-            "Check the workspace, the observed value and the proposed value. Expand the control mapping to see what the evidence supports. Choose Continue to live target to review the actual policy and its assignments.",
-            "Select the matching policy, enter the reason, and choose Prepare exact review. Verify the before and after values and affected assignments. Approve this exact change, then select Run approved change.",
-            "The result records the change from three hundred to nine hundred seconds. This demonstration uses an unassigned policy. Device enforcement requires its own evidence. You can open policy and device status or review the mapped control.",
-            "Select Recheck this finding to compare fresh data against the original baseline. Here the difference is gone. When you started from a GCC High finding, use Back to Microsoft findings to continue the readiness review."
+            "In Microsoft 365, open Overview. Check the client, cloud, connection status and last successful sync before reviewing service coverage.",
+            "Expand a service under Needs attention or Not checked. Check source access, or view sync history to investigate missing data.",
+            "Follow the suggested next step. When connected, choose Open Devices & Users to review inventory or select Review Microsoft findings when available."
           ]
         },
         {
@@ -443,19 +447,20 @@
           "route": "m365-operations/clients",
           "path": "Microsoft 365 → Connections → Setup guide",
           "steps": [
-            "Select the client workspace and choose its actual cloud. Commercial and GCC High use separate Microsoft sign-in authorities, permissions and application registrations.",
-            "An authorized tenant administrator can consent directly or use the client consent request. Confirm the returned tenant ID and cloud, then run the first read.",
-            "Inspect collection coverage and licensing or permission gaps before using the findings."
+            "Open Connections in the intended workspace. Choose Commercial or GCC High to match the client’s actual Microsoft tenant.",
+            "Open Setup Guide and check prerequisites. Have an authorized tenant administrator use Connect Microsoft 365, or send the GCC High consent request when available.",
+            "After consent, verify the returned tenant and cloud. Select Sync, then review coverage before relying on the results."
           ]
         },
         {
           "id": "clients",
           "title": "Connect and select customer tenants",
           "route": "m365-operations/clients",
-          "path": "Microsoft 365 → Connections",
+          "path": "Microsoft 365 → Connections → Managed tenants",
           "steps": [
-            "Open Connections, confirm who owns the workspace, and inspect each customer’s tenant ID, cloud and connection state. Select only the clients that belong in the current task.",
-            "Use the client connection or the supported partner relationship for that tenant. Verify its readiness before opening Operations. Recheck the selection after switching workspaces."
+            "On Connections, scroll to Managed tenants. Search by company or domain, and check the cloud for each client.",
+            "Select the intended tenant. Check the domain and connection status before including it in a task.",
+            "Review the selected count. Choose task opens Bulk operations, where you can select the appropriate job or tenant check."
           ]
         },
         {
@@ -464,9 +469,9 @@
           "route": "m365-operations/current",
           "path": "Microsoft 365 → Policies → Current policies",
           "steps": [
-            "Open Current policies and select Refresh beside the heading. Check the workspace, tenant, cloud and collection time, then inspect Collection coverage.",
-            "Search by policy name, setting or control ID. Open a policy to compare its configured value with the approved baseline and see its included or excluded assignments.",
-            "Expand the framework mappings under a setting. Use Explain on a device for an identified device and review what Microsoft actually reported."
+            "In Microsoft 365 → Policies → Current policies, confirm the workspace and refresh the inventory.",
+            "Check Collection coverage. Search by name, setting or control ID and open the matching policy.",
+            "Check assignments and compare configured settings with the approved baseline. Follow a control mapping or use Explain on a device."
           ]
         },
         {
@@ -475,9 +480,9 @@
           "route": "m365-operations/tasks",
           "path": "Microsoft 365 → Bulk operations → Standard jobs",
           "steps": [
-            "Select the intended clients and open Standard jobs. Choose the job, such as creating a shared mailbox, and enter the specific values for each tenant.",
-            "For single-client changes on a linked, ready tenant, you can also run Create user, Create shared mailbox, and Offboard user directly on the Devices & Users → Users tab.",
-            "Review the target domains, names and addresses before confirming. Open History and inspect the individual tenant results. Investigate a partial result before repeating a write."
+            "For selected tenants, open Bulk operations and Standard jobs. Choose Create shared mailbox and review each address before confirming.",
+            "For one connected, authorized client, open Devices & Users → Users. Choose Create user or Shared mailbox.",
+            "For an offboarding, select the user, confirm their sign-in and choose Offboard user. Check History for individual results before retrying."
           ]
         },
         {
@@ -486,8 +491,9 @@
           "route": "m365-operations/tasks",
           "path": "Microsoft 365 → Bulk operations → Saved & one-off commands",
           "steps": [
-            "Select the authorized customer tenants, then open Saved and one-off commands. Inspect the saved command or enter the intended command and review its parameters.",
-            "Confirm the target list and the expected effect. After execution, open the per-client result, inspect errors and retain the reviewed result for follow-up."
+            "Open Saved and one-off commands under Bulk operations. Check the selected client count before reviewing any command.",
+            "Expand View PowerShell for a saved command. Read the exact command and verify the intended scope.",
+            "Use the one-off field for a single task. Check each tenant and review the results in History before retrying."
           ]
         },
         {
@@ -496,8 +502,9 @@
           "route": "m365-operations/tasks",
           "path": "Microsoft 365 → Bulk operations → Tenant checks",
           "steps": [
-            "Open Tenant checks and review the saved expectations for the selected clients. Run a comparison and inspect each tenant’s individual findings.",
-            "Before enabling an available recurring check, review the schedule and coverage. Check History for completion and freshness. Treat a missing result as a collection issue to investigate."
+            "After selecting tenants on Connections, open Bulk operations and choose Tenant checks. Verify the selected client count.",
+            "Review the saved baseline for guest invitations, security defaults and expected administrators. Select Check selected clients now to compare.",
+            "For recurring checks, review the weekday time and time zone before enabling the schedule. Check History for each tenant’s result."
           ]
         },
         {
@@ -506,31 +513,44 @@
           "route": "m365-operations/overview/readiness",
           "path": "Microsoft 365 → Overview → GCC High readiness",
           "steps": [
-            "In a workspace without a connection, open Microsoft 365 → Overview → GCC High setup to start the guided connection. After connecting, confirm the tenant and run the Microsoft check.",
-            "Follow a result into its control, access review or remediation workflow. Review the assessment boundary, assignments and companion evidence before changing an assessment."
+            "For a new government workspace, open Microsoft 365 and choose GCC High setup. Follow the guided connection steps.",
+            "Once connected, check the tenant in GCC High readiness. Choose Check Microsoft now to collect the latest signals.",
+            "In Results, distinguish potential gaps from checks that could not run. Confirm the system boundary before relying on this evidence."
           ]
         },
         {
           "id": "drift",
-          "title": "Investigate policy drift and approved exceptions",
+          "title": "Compare live settings and review drift",
           "route": "m365-operations/drift",
           "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
-            "Select the workspace and check the Endpoint Baseline card’s Draft, Approved · Active, or Archived status pill and full-width Baseline / Version selector.",
-            "When you import a policy folder, check the comparable settings and policy counts. If Compare is unavailable, refresh the live tenant data and resolve any incomplete collections. An empty comparison is not proof that the tenant matches the baseline.",
-            "Review the plain-English settings summary above Advanced JSON baseline values, confirm the date-only effective date, and click Approve & Activate Baseline when ready (or Save Draft while iterating).",
-            "Once approved, select Compare Against Live to check current settings against that version. For Session Lock, compare the observed seconds with the approved 900-second target, review any approved exception’s scope and expiry, and export the comparison with its collection time."
+            "Check the active version. If you have a draft, review it before choosing Approve & Activate Baseline. Compare the approved version against live Intune settings.",
+            "In Compliance Automation, the Deployment package also has a Sync and Compare button. Use it when settings are marked Unknown.",
+            "Here, the live timeout is thirty minutes and the approved value is fifteen. Expand Evidence needed to see what still needs verification.",
+            "Only eligible missing settings can be selected. Review them before creating an unassigned policy. Assign a pilot group separately."
           ]
         },
         {
           "id": "baselines",
-          "title": "Import, version and assign baselines",
-          "route": "deployment-blueprints",
-          "path": "Baseline library → Blueprint library",
+          "title": "Import and approve an Intune baseline",
+          "route": "m365-operations/drift",
+          "path": "Microsoft 365 → Policies → Baselines & drift",
           "steps": [
-            "Open the Endpoint Baseline card under Microsoft 365 → Policies → Baselines & drift and click Create Baseline to start from a sync, or open the Import / Export menu to choose Import Baseline JSON, Import Microsoft Policy Folder, or Export Baseline JSON.",
-            "Inspect the plain-English settings summary (and expand Advanced JSON baseline values only if needed), set the date-only effective date, and click Approve & Activate Baseline to promote the new version.",
-            "Confirm the client workspace assignments and active comparison version, then select Compare Against Live to verify that the intended policy maps to the baseline entry."
+            "In Microsoft 365, open Policies, then Baselines and drift. Open the Import / Export menu and choose a baseline file or a Microsoft policy folder.",
+            "Check the draft’s name, effective date, and comparable settings. For this client, Session Lock should be fifteen minutes.",
+            "Save a draft while you review the settings. When the version is approved, select Approve and Activate Baseline.",
+            "Look for Approved and Active on the correct version. That makes it the reference for comparisons. It does not deploy a policy."
+          ]
+        },
+        {
+          "id": "blueprint-library",
+          "title": "Assign a company blueprint across clients",
+          "route": "deployment-blueprints",
+          "path": "Provider workspace → Management → Baseline library",
+          "steps": [
+            "As a provider owner or administrator, open Baseline library and select Create baseline. Choose a template source and review the draft.",
+            "Select a blueprint, choose Assign clients, check the managed workspaces and save the assignments.",
+            "Sync each client, then select Validate all. Review missing data and differences before sharing the deployment plan. Validation does not change client settings."
           ]
         },
         {
@@ -579,44 +599,46 @@
         },
         {
           "id": "intune",
-          "title": "Prepare and approve an Intune deployment",
-          "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Policies → Intune policies",
+          "title": "Compare missing settings in a Windows deployment package",
+          "route": "m365-operations/compliance",
+          "path": "Microsoft 365 → Compliance Automation → Deployment package → Sync and Compare",
           "steps": [
-            "In Compliance Automation, open Deployment package and select Sync and Compare. Check the selected framework and the latest Intune coverage. An Unknown result needs more information before you can select a missing setting.",
-            "Check connection readiness and choose an existing unassigned policy, the no-JSON Session Lock starter, or a supported Windows Settings Catalog JSON template. Select the tenant and an intended pilot group, then inspect the proposed settings and assignments.",
-            "Prepare the exact review, read the proposed change, and supply the reason. Run the approved change only after the required approval.",
-            "Re-read Microsoft’s result and check live device reporting (including compliance, BitLocker, and Defender status) before widening assignments. Trigger a Quick or Full Defender scan directly from Dakeeko when updated device scan evidence is needed."
+            "Open Compliance Automation and confirm the workspace and framework. Unknown settings need a complete comparison before you can select them.",
+            "In Deployment package, choose Sync and Compare. Check the new comparison time and expand the framework reference to see the remaining evidence.",
+            "Select only eligible missing settings. Choose Review missing settings, check the proposed unassigned policy and review pilot assignments separately."
           ]
         },
         {
           "id": "entra",
           "title": "Review Entra and Windows compliance pilots",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Policies → Intune policies → Pilot workflows",
+          "path": "Microsoft 365 → Policies → Intune policies",
           "steps": [
-            "Choose the Entra access or Windows compliance pilot offered for the workspace. Read the prerequisites, supported settings and consent status for that cloud.",
-            "Identify the pilot group and exclusions. Inspect the proposed access impact and assignment before approval. Verify the recorded result against the same tenant and policy."
+            "In Microsoft 365, open Policies, then Intune policies. Confirm which workspace or selected tenants the change will affect.",
+            "Choose Manage Windows device compliance to compare existing antivirus rules before you prepare a pilot policy.",
+            "For Conditional Access, choose Create or manage Entra access policies. Start in report-only mode and review the excluded accounts."
           ]
         },
         {
           "id": "device",
-          "title": "Review group membership and device results",
-          "route": "m365-operations/current",
-          "path": "Current policies → Explain on a device",
+          "title": "Check device health and review a Defender scan",
+          "route": "assets",
+          "path": "Devices & Users → Devices → Security",
           "steps": [
-            "Open the policy and select Explain on a device for a supported setting. Search for the exact Intune device name and confirm the device identifier.",
-            "Check group membership, assignments, returned policy status, and live Intune telemetry (BitLocker encryption, Defender realtime protection and signature age, compliance, and last sync freshness). Trigger a Quick or Full Defender scan if needed, and retain any unavailable reporting limitation."
+            "Select the Windows device and verify its workspace, name and latest check-in. Review the saved inventory alongside the Intune report.",
+            "Open Security. Compare Defender and Intune reports, including scan times, signature versions and real-time protection.",
+            "For eligible Windows devices, review Run quick scan or Run full scan and confirm the exact target. Check Activity & evidence for the result. A request alone does not establish completion."
           ]
         },
         {
           "id": "history",
-          "title": "Verify changes and attach control evidence",
+          "title": "Verify policy changes and deployment results",
           "route": "m365-operations/history",
           "path": "Microsoft 365 → History",
           "steps": [
-            "Open History and choose Tasks, Tenant checks or Policies. Find the recorded run and inspect each client result, the reviewed value, and any verification errors.",
-            "For the Session Lock example, confirm the same policy reads 900 seconds after correction. Save the reviewed result to the matching control and assess device coverage separately."
+            "Open History in Microsoft 365. Choose Policy runs to find changes to policies and assignments.",
+            "For one workspace, open its policy runs. Find the matching policy and compare the verified result with your approved change.",
+            "For a rollout, open multi-client deployment history. Check each tenant’s result and device check-ins before you retry a failed target."
           ]
         }
       ]
@@ -664,64 +686,68 @@
       "features": [
         {
           "id": "soc-inbox",
-          "title": "Triage, claim and correlate a case",
+          "title": "Triage and claim an incident",
           "route": "security-operations",
           "path": "Connections → Security Operations → Incident inbox",
           "steps": [
-            "Start on the refreshed SOC v2 Overview to check top KPI tiles (or follow the 3-step Quick-Start card if no feeds are active), then open the incident inbox in the intended client workspace.",
-            "Read severity, source, SLA age badge, time, owner and current status, and use inline Claim to take ownership directly from the queue.",
-            "Inspect the case timeline, 5 response playbook checklists, alert suppression rules (with optional expiration), and Intune plus Dakeeko Endpoint Agent context on the Affected device panel. Use Block / offboard user when immediate containment is needed."
+            "On the SOC v2 Overview, confirm the workspace and compare urgent cases with reporting feeds.",
+            "Open Incident inbox, check the source and response timer, then claim an unassigned case.",
+            "Open the case to review the affected device and choose a response playbook. Save checked steps as an internal note."
           ]
         },
         {
           "id": "soc-handoff",
           "title": "Hand off a case and publish a client update",
           "route": "security-operations",
-          "path": "Security Operations → Case timeline",
+          "path": "Security Operations → Incident inbox → Open case",
           "steps": [
-            "Open the case and record the handoff with the receiving operator and outstanding work. The recipient accepts the handoff.",
-            "Use Draft client update to prepare a clear customer summary and review what will be published separately from internal analyst notes. Complete the relevant response playbook checklist and resolve the case after documenting the outcome and evidence."
+            "Open a case you own. Select Hand off, describe what remains and choose the next operator.",
+            "The recipient opens My handoffs and selects Accept handoff to take ownership.",
+            "Select Draft client update, review the wording and save the customer update. Check its visibility in the timeline."
           ]
         },
         {
           "id": "soc-coverage",
-          "title": "Enroll sources and verify monitoring coverage",
+          "title": "Set up monitoring and verify coverage",
           "route": "security-operations",
           "path": "Security Operations → Monitoring coverage",
           "steps": [
-            "Open Monitoring coverage to register a source, enable a connected Sentinel workspace, or configure opt-in app-only certificate auth for 24/7 Defender alert polling across Commercial and GCC High.",
-            "Configure Teams, Slack, or generic HTTPS webhook alerting (including post-commit notifications for incoming feeds and manual cases), and manage alert suppression rules to reduce known noise.",
-            "For a drill, enter the exact Azure exercise incident resource GUID and run a collection covering its event time. Verify the case, heartbeat, and paging arrangements for that workspace."
+            "If no feeds are active, administrators can select Open coverage from Quick-start on Overview.",
+            "Choose a connected source, enable collection and check the latest receipt against the expected interval.",
+            "Review paging and webhook settings. Keep any approved suppression specific to a source and set an expiration."
           ]
         },
         {
           "id": "soc-actions",
           "title": "Review Sentinel comments and closures",
           "route": "security-operations",
-          "path": "Security Operations → Case → Sentinel Actions",
+          "path": "Security Operations → Incident inbox → Open case → Microsoft Sentinel incident",
           "steps": [
-            "Open a case imported from Sentinel and choose Review comment in Sentinel or Review closure in Sentinel. Check the workspace, incident number and current remote status.",
-            "Submit the reviewed plan and open Sentinel Actions. A different workspace administrator must approve closure before execution. Verify the remote result and follow the case timeline."
+            "Open a case from an enabled native Sentinel feed. Choose whether to review a comment or closure.",
+            "Check the incident number and status in Actions. For a closure, select a classification and explain the outcome.",
+            "Submit the plan. A different administrator must approve a closure before execution. Verify the result in Sentinel."
           ]
         },
         {
           "id": "soc-reports",
-          "title": "Retain incidents, publish reports and export evidence",
+          "title": "Report on incidents and preserve evidence",
           "route": "security-operations",
           "path": "Security Operations → Reports & evidence",
           "steps": [
-            "Open Reports and evidence to review the published responsibility matrix, reporting coverage, and download an Executive PDF report summarizing SOC posture and response activity.",
-            "Inspect the timeline export before sharing it with an analyst or the client. An authorized admin can place a case on legal hold, review retention eligibility, and preview an evidence draft before publishing it to the library."
+            "In Reports & evidence, run a monthly report and review operational cases separately from exercises before downloading the executive PDF.",
+            "Check the published responsibility matrix and retention period. An administrator can place a case on legal hold.",
+            "Open a case to download its internal timeline or preview an evidence draft. Review included updates before saving."
           ]
         },
         {
           "id": "soc-portfolio",
-          "title": "Work a managed client queue",
+          "title": "Prioritize cases in the managed client queue",
           "route": "security-operations",
           "path": "Security Operations → Managed client queue",
           "steps": [
-            "In a provider workspace, open the managed client queue. Use Portfolio search along with the Urgent and Late filters to locate priority cases, and verify the client name before claiming or opening a case.",
-            "Check the client-specific duty and escalation plan, document the decision in that client’s timeline, and return to the portfolio to review outstanding work."
+            "Open Managed client queue from the provider workspace and search for an assigned client.",
+            "Select Urgent only for unacknowledged high or critical cases. Late feeds highlights missed reporting intervals.",
+            "Confirm the client before opening its overview. Check the response plan in Monitoring coverage and save an internal case note."
           ]
         }
       ]
@@ -877,14 +903,13 @@
         },
         {
           "id": "edr",
-          "title": "Collect endpoint and webhook observations",
-          "route": "integrations",
-          "path": "Integrations → Evidence sources",
+          "title": "Deploy the signed Windows agent and review fleet health",
+          "route": "assets",
+          "path": "Devices & Users → Agent fleet & offline import",
           "steps": [
-            "In Devices & Users, open Agent fleet & offline import. Select the client workspace and review the signed Dakeeko Endpoint Agent installer or Intune deployment package before piloting it.",
-            "Use workspace-specific enrollment for managed deployments. For disconnected devices, review and import the verified offline bundle in the intended workspace.",
-            "Filter the fleet by last report to find waiting, stale and offline devices. Inspect the latest reported BitLocker, firewall and Defender observations. Review exceptions and check the scope before using them as evidence.",
-            "For other endpoint providers, check connection health and the most recent webhook or sync result in Integrations."
+            "Under Devices & Users → Agent fleet & offline import, confirm the client workspace. Verify the release and publisher before selecting the Windows installer or Intune package.",
+            "Use workspace-specific enrollment. Protect enrollment tokens and revoke them when done. For disconnected devices, select a verified offline JSON bundle and choose Import bundle.",
+            "Back in the fleet, select Stale or Offline. Check the last report time before following up on a missing device."
           ]
         }
       ]
@@ -899,8 +924,9 @@
           "route": "reports/executive-summary",
           "path": "Reports → Executive Summary / Gap Assessment",
           "steps": [
-            "Open Executive Summary and verify the client, scope and assessment date. Preview the summary and inspect which controls and open work drive its totals.",
-            "Open Gap Assessment to review the live SPRS score, family breakdown, and open items. Regenerate after saved changes, then choose Executive Summary, Assessed Gaps Only, or Full 110 Controls to export a white-label navy/cyan PDF with unsplit control cards and Page X of Y footers."
+            "Open Reports → Executive Summary and select Preview Report for a one-page leadership view.",
+            "Check the organization, report date, score, open POA&Ms and timeline. Use Download PDF to share the leadership view.",
+            "For remediation detail, open Gap Assessment. Choose Executive summary, Assessed gaps only, or Full 110 controls before selecting Export PDF."
           ]
         },
         {
@@ -1002,13 +1028,14 @@
         },
         {
           "id": "billing",
-          "title": "Review subscription and framework access",
+          "title": "Review workspace charges and annual savings",
           "route": "team",
-          "path": "Account → Subscription and workspace access",
+          "path": "My Account → Review annual billing",
           "steps": [
-            "Review the billing owner and current workspace coverage before adding a framework or workspace. Check which program is enabled for this client and which role the signed-in person has.",
-            "When a monthly workspace preview shows an upfront payment, check the full rate due today and the credit toward the next renewal. An eligible switch to annual applies that credit once, separately from annual savings. After payment, verify access in the client workspace.",
-            "Eligible monthly subscribers can select Check annual savings in My Account. Review the total for your current workspaces and the effective date before confirming. Switching to annual keeps the original end date of a first-year offer."
+            "Review the workspace prepayment in the monthly purchase preview. Check the amount due today, the credit on the next invoice and the full monthly rate after that.",
+            "Eligible monthly subscribers can open My Account to compare twelve monthly payments with the annual price across all their current workspaces.",
+            "Select Review annual billing. Annual savings, unused monthly time, and any prepaid workspace credit appear separately. Check the amount due today.",
+            "Choose Keep monthly to leave billing unchanged, or confirm to switch today. Switching does not restart an existing first-year discount."
           ]
         },
         {
@@ -1033,13 +1060,14 @@
         },
         {
           "id": "admin",
-          "title": "Inspect the platform account directory",
+          "title": "Check a billing owner and review custom pricing",
           "route": "admin",
-          "path": "Admin → Account Directory",
+          "path": "Admin → Account Directory → Custom Pricing",
           "steps": [
-            "Platform administrators open Account Directory, select the exact user or billing owner, and review role, recent sign-ins and workspace relationships.",
-            "Distinguish a fresh sign-in from an app reopen. Verify the account and organization before investigating access or correcting a provisioning issue.",
-            "For an approved account-specific offer, open Custom Pricing for the billing owner. Verify the monthly amount, annual equivalent and offer period. Additional client workspaces retain their standard rates."
+            "Platform administrators can open Account Directory and select an account. Check the billing owner, role, and workspace before making changes.",
+            "For an eligible direct account, select Custom Pricing. Verify the owner’s email before entering an approved first-year offer.",
+            "Enter the approved monthly rate and check the annual equivalent. The first-year offer applies to the first framework in the primary workspace. Additional client workspaces keep their regular rates.",
+            "Review the regular rate and any additional workspace charges. Saving makes the offer available at checkout without starting paid service."
           ]
         },
         {
@@ -1084,29 +1112,31 @@
           "route": "m365-operations/overview/readiness",
           "path": "Microsoft 365 → Overview → Results",
           "steps": [
-            "Review the current user and privileged-role inventory in the connected tenant. Compare accounts, groups and authentication coverage with the expected roles and boundary.",
-            "During an offboarding review, identify the specific account and any remaining access. Record the reviewed action, verify the resulting state again, and retain supporting evidence."
+            "Open Results and review Identity Governance. If consent is missing, resolve that first so you can evaluate access.",
+            "In Devices and Users, find the person under Users. Confirm their sign-in address, then choose Review authentication to check their methods.",
+            "For a departing employee, choose Offboard user to review the proposed action. Recheck access afterward and retain the result."
           ]
         },
         {
           "id": "ms-assets",
           "title": "Reconcile Microsoft users, devices and asset records",
           "route": "assets",
-          "path": "Assets → Synced Users & Asset Mappings",
+          "path": "Devices & Users → Asset inventory tools → Synced Users & Asset Mappings",
           "steps": [
-            "Choose the workspace with a healthy Microsoft connection. Review synced users and devices, live Intune telemetry (BitLocker, Defender health and signature age, compliance, and last sync freshness), and existing asset matches.",
-            "For Windows workstations or servers outside Intune (Active Directory, Hybrid, Workgroup, or air-gapped networks), collect posture via the read-only Dakeeko Endpoint Agent or an offline SHA-256 JSON bundle.",
-            "Compare stable identifiers before creating or linking inventory records. Resolve ambiguous or duplicate matches manually and check the control’s linked asset list."
+            "In Devices & Users, expand Asset inventory tools. Under Synced Users & Asset Mappings, compare the counts for mapped and unmatched devices.",
+            "Check each hostname against the assigned person and source. Look for unmatched devices and investigate duplicate names.",
+            "After verifying the assignment, choose the correct directory user and save that row. Refresh the list to confirm the match."
           ]
         },
         {
           "id": "entra-pilots",
           "title": "Preview Conditional Access impact and exclusions",
           "route": "m365-operations/policies",
-          "path": "Microsoft 365 → Policies → Intune policies → Entra pilot",
+          "path": "Microsoft 365 → Policies → Intune policies → Create or manage Entra access policies",
           "steps": [
-            "Review the supported Conditional Access pilot and verify the tenant, test group and emergency-access exclusions. Inspect the proposed effect on users and applications.",
-            "Start with the supported review or report-only path as appropriate. Keep the change evidence and review the observed impact before approving a wider rollout."
+            "Confirm the tenant and choose a small pilot security group. Here we’re testing a requirement for multifactor authentication.",
+            "Select a separate group for emergency access. Confirm its members before you choose Review policy.",
+            "Verify group sizes, exclusions, and report-only mode. After the pilot begins, review its sign-in impact before considering enforcement."
           ]
         },
         {
@@ -2428,12 +2458,13 @@
         },
         {
           "id": "directory",
-          "title": "Work with Microsoft directory and mailbox records",
+          "title": "Inspect directory roles and mailbox forwarding",
           "route": "m365-operations/clients",
-          "path": "Microsoft 365 → Connections → Directory",
+          "path": "Microsoft 365 → Connections → Bulk operations → Tenant checks",
           "steps": [
-            "Select one connected tenant and open its available directory view. Search for the intended account or mailbox and verify its domain and identity.",
-            "For a change, switch to the supported Operations job and review the target and parameters. Return to the directory or run history to verify the specific result."
+            "In Connections, select the client under Managed tenants. Check the company name and cloud before opening Bulk operations.",
+            "Open Tenant checks and expand Inspect tenant details without a baseline comparison. These checks are read-only.",
+            "Select a directory role or mailbox forwarding check. Confirm the client and review the results before planning any changes."
           ]
         },
         {
@@ -2448,12 +2479,13 @@
         },
         {
           "id": "session-access",
-          "title": "Sign in and recover access",
+          "title": "Sign in with email or a passkey",
           "route": "team",
-          "path": "Sign in → Account connection",
+          "path": "Sign in → Verify your account",
           "steps": [
-            "Enter the one-time code from your email and choose Verify sign-in code. If you already have a passkey, select Sign in with a passkey and complete the device prompt. Confirm the correct account and workspace.",
-            "If a program is missing, check the invitation, workspace selection and role with its owner. For Microsoft consent errors, confirm the tenant and cloud in the connection setup separately."
+            "To sign in by email, use the address on your invitation. Enter your password, then choose Sign in with Email.",
+            "When prompted, enter the six-digit code from your email and select Verify sign-in code.",
+            "If you already registered a passkey, choose Sign in with a passkey and follow your device prompt. Check the workspace name after signing in."
           ]
         },
         {

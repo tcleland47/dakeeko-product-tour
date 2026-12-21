@@ -1,27 +1,28 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:04.379
+Open Compliance Automation and confirm the workspace and
+framework.
 
-00:00:02.400 --> 00:00:04.799
-Select Intune policies.
+00:00:04.566 --> 00:00:08.891
+Unknown settings need a complete comparison before you can
+select them.
 
+00:00:09.287 --> 00:00:12.094
+In Deployment package, select Sync and Compare.
 
-00:00:05.000 --> 00:00:09.800
-Check connection readiness and choose the existing policy or a
-supported template.
+00:00:12.282 --> 00:00:15.472
+Stay here while Dakeeko checks the latest Intune settings.
 
-00:00:09.954 --> 00:00:15.693
-Select the tenant and an intended pilot group, then inspect the
-proposed settings and assignments.
+00:00:15.867 --> 00:00:18.787
+Expand Evidence needed to see the remaining checks.
 
-00:00:15.847 --> 00:00:20.306
-Prepare the exact review, read the proposed change, and supply the
-reason.
+00:00:18.974 --> 00:00:22.780
+Select a missing setting for a new, unassigned Windows
+policy.
 
-00:00:20.460 --> 00:00:23.852
-Run the approved change only after the required approval.
+00:00:23.176 --> 00:00:26.393
+Choose Review missing settings to inspect the proposal.
 
-00:00:24.006 --> 00:00:29.254
-Re-read Microsoft’s result and check device reporting before widening
-assignments.
+00:00:26.580 --> 00:00:29.963
+Review creation and any later pilot assignment separately.

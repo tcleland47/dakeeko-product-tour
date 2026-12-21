@@ -1,18 +1,27 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.678
-Open the inline Gap Assessment v2 workspace to see your live SPRS score,
-compliance percentage, and separate Not Met versus Unassessed counts.
+00:00:00.250 --> 00:00:02.376
+Open Gap Assessment under Reports.
 
-00:00:10.128 --> 00:00:19.075
-Click any of the 14 family tiles to filter open controls, and toggle
-remediation effort between All controls and Assessed controls only.
+00:00:02.563 --> 00:00:08.537
+Check the SPRS score and compliance percentage, then
+compare confirmed gaps with unassessed controls.
 
-00:00:19.525 --> 00:00:30.763
-Each control card shows structured remediation steps, a dedicated Evidence
-to attach strip, and one-click Open Control, Link Evidence, or Create POA&M
-buttons.
+00:00:08.933 --> 00:00:13.744
+Choose Assessed only to estimate work on controls your
+team has already reviewed.
 
-00:00:31.213 --> 00:00:42.210
-Choose Executive Summary, Assessed Gaps Only, or Full 110 Controls from the
-scope menu and click Download PDF for a white-label navy and cyan report.
+00:00:13.931 --> 00:00:16.547
+Select Access Control to narrow the findings.
+
+00:00:16.943 --> 00:00:19.217
+Choose Partial and search for Session Lock.
+
+00:00:19.404 --> 00:00:23.256
+Read the suggested steps and check which evidence the
+assessor needs.
+
+00:00:23.652 --> 00:00:30.592
+Open the control for more context, link supporting
+evidence, or create an action plan to track the remaining
+work.

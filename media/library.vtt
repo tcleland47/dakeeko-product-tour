@@ -1,13 +1,29 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.943
-Open Evidence Library under Compliance to upload files once, search by name,
-filter by All, Unlinked, or Linked, and download ZIP archives.
+00:00:00.250 --> 00:00:03.203
+In the client workspace, open Evidence Library.
 
-00:00:11.393 --> 00:00:19.865
-Click Scan with AI directly on any uploaded file to map it to relevant
-controls and assessment objectives without leaving the Evidence Library.
+00:00:03.390 --> 00:00:07.806
+Drop a file into the upload area, then preview the
+original before linking it.
 
-00:00:20.315 --> 00:00:30.038
-Review suggested mappings, quotes, and exceptions in the Evidence Analyzer
-receipt, then choose Link Evidence Only or Apply supported changes.
+00:00:08.202 --> 00:00:10.577
+Filter by Unlinked and search for a file.
+
+00:00:10.765 --> 00:00:16.006
+Scan it individually, or use AI Scan Unlinked to review
+several files together.
+
+00:00:16.401 --> 00:00:18.266
+The policy defines a timeout.
+
+00:00:18.454 --> 00:00:23.796
+Review missing evidence and collect a device test before
+accepting the remaining objectives.
+
+00:00:24.192 --> 00:00:26.762
+Revisit saved results in Analysis history.
+
+00:00:26.950 --> 00:00:32.776
+Select specific files for a smaller download, or export
+the entire library as a zip file.

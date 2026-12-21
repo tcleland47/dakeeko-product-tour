@@ -3,8 +3,30 @@ import json
 import hashlib
 import re
 import subprocess
+from array import array
 from fractions import Fraction
 from pathlib import Path
+from statistics import correlation
+
+
+def narration(path):
+    """Return speech energy in 20 ms windows, independent of the video codec."""
+    samples = array('h', subprocess.check_output([
+        'ffmpeg', '-nostdin', '-v', 'error', '-i', str(path), '-map', '0:a:0',
+        '-ac', '1', '-ar', '8000', '-f', 's16le', '-'
+    ]))
+    return [sum(map(abs, samples[i:i+160])) for i in range(0, len(samples), 160)]
+
+
+def check_narration(reference, path):
+    # AAC priming can shift the start by a few frames between MP4 and HLS.
+    actual = narration(path)
+    if abs(len(reference) - len(actual)) > 10 or min(len(reference), len(actual)) < 50:
+        raise ValueError(f'Unexpected narration length in {path.name}')
+    size = min(len(reference), len(actual)) - 10
+    match = max(correlation(reference[5:5+size], actual[i:i+size]) for i in range(11))
+    if match < 0.90:
+        raise ValueError(f'{path.name} audio does not match the reviewed desktop recording ({match:.2f})')
 
 
 def check(path):
@@ -42,12 +64,26 @@ catalog = subprocess.check_output([
 ], cwd=root)
 lessons = json.loads(catalog)
 revisions = json.loads((root / 'media-revisions.js').read_text().partition('=')[2].strip().removesuffix(';'))
+# A codec check alone cannot distinguish narrators. A new recording must be
+# reviewed against the approved Heart voice before replacing its fingerprint.
+review = json.loads((root / '.github/scripts/heart-narration.json').read_text(encoding='utf-8'))
+offline = json.loads((root / 'offline-captions.js').read_text(encoding='utf-8').partition('=')[2].strip().removesuffix(';'))
+if review['voice'] != 'af_heart' or review['speed'] != 0.98:
+    raise SystemExit('The approved tour narrator is Kokoro af_heart at 0.98 speed.')
+if len(lessons) != len(set(lessons)) or any(set(x) != set(lessons) for x in (review['lessons'], offline, revisions)):
+    raise SystemExit('Catalog, Heart review, caption and media revision IDs must agree.')
 for lesson in lessons:
     try:
         source = root / 'media' / (lesson + '.mp4')
         check(source)
         stream = root / 'streams' / lesson / revisions[lesson]
-        if (stream / 'source.sha256').read_text().strip() != hashlib.sha256(source.read_bytes()).hexdigest():
+        digest = hashlib.sha256(source.read_bytes()).hexdigest()
+        if review['lessons'][lesson] != digest:
+            raise ValueError('Unreviewed recording. Verify Heart narration and caption timing before updating the review fingerprint.')
+        captions = (root / 'media' / (lesson + '.vtt')).read_text(encoding='utf-8')
+        if '-->' not in captions or offline[lesson].replace('\r\n', '\n').strip() != captions.strip():
+            raise ValueError('Missing or stale offline captions')
+        if (stream / 'source.sha256').read_text().strip() != digest:
             raise ValueError('Mobile stream needs rebuilding')
         manifest = stream / 'lesson.m3u8'
         lines = manifest.read_text().splitlines()
@@ -57,6 +93,9 @@ for lesson in lessons:
         if any(not (stream / part).is_file() for part in parts):
             raise ValueError('Missing mobile stream segment')
         check(stream / 'mobile.mp4')
+        reference = narration(source)
+        check_narration(reference, stream / 'mobile.mp4')
+        check_narration(reference, manifest)
         mobile = json.loads(subprocess.check_output([
             'ffprobe', '-v', 'error', '-show_streams', '-show_data', '-of', 'json', str(manifest)
         ]))['streams']

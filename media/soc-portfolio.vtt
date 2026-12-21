@@ -1,17 +1,35 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Security Operations.
+00:00:00.250 --> 00:00:03.494
+In your provider workspace, open Managed client queue.
 
+00:00:03.682 --> 00:00:07.184
+Use Find client to narrow the list of assigned workspaces.
 
-00:00:02.600 --> 00:00:05.779
-In a provider workspace, open the managed client queue.
+00:00:07.580 --> 00:00:10.808
+Select Late feeds to find missed reporting intervals.
 
-00:00:05.933 --> 00:00:11.224
-Filter cases and verify the client name before taking ownership or
-opening a case.
+00:00:10.995 --> 00:00:15.179
+Expand source coverage to identify the feed and its last
+receipt.
 
-00:00:11.378 --> 00:00:20.722
-Check the client-specific duty and escalation plan, document the
-decision in that client’s timeline, and return to the portfolio to
-review outstanding work.
+00:00:15.575 --> 00:00:19.856
+Urgent only shows clients with unacknowledged high or
+critical cases.
+
+00:00:20.044 --> 00:00:23.569
+Confirm the client name, then select Open client overview.
+
+00:00:23.964 --> 00:00:27.362
+Inside the client workspace, open Monitoring coverage.
+
+00:00:27.550 --> 00:00:32.544
+Check the response plan for the primary contact, backup
+and authority to respond.
+
+00:00:32.940 --> 00:00:35.263
+Claim the incident in this client’s inbox.
+
+00:00:35.450 --> 00:00:40.046
+Save an internal note about your decision, then return to
+the provider workspace.

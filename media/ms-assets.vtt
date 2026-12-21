@@ -1,20 +1,23 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Assets.
+00:00:00.250 --> 00:00:03.941
+Check the synced users and managed devices for this
+workspace.
 
+00:00:04.128 --> 00:00:06.695
+Compare the mapped and unmatched device counts.
 
-00:00:02.600 --> 00:00:05.608
-Choose the workspace with a healthy Microsoft connection.
+00:00:07.091 --> 00:00:10.367
+Check each hostname against the assigned person and
+source.
 
-00:00:05.762 --> 00:00:11.416
-Review synced users and devices, the latest collection time, and
-existing asset matches.
+00:00:10.555 --> 00:00:14.253
+Look for unmatched devices and investigate duplicate
+names.
 
-00:00:11.570 --> 00:00:16.135
-Compare stable identifiers before creating or linking inventory
-records.
+00:00:14.649 --> 00:00:19.536
+After verifying the assignment, choose the correct
+directory user and save that row.
 
-00:00:16.289 --> 00:00:21.772
-Resolve ambiguous or duplicate matches manually and check the
-control’s linked asset list.
+00:00:19.724 --> 00:00:21.706
+Refresh the list to confirm the match.

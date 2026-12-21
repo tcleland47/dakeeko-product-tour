@@ -1,10 +1,39 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.247
-Open Reports and evidence to review your shared responsibility matrix and
-download an Executive PDF report summarizing SOC posture and response
-metrics.
+00:00:00.250 --> 00:00:02.652
+Choose the reporting month and run the report.
 
-00:00:10.697 --> 00:00:19.925
-Place cases on legal hold, verify retention eligibility, and preview an
-evidence draft before publishing it straight into the Evidence Library.
+00:00:02.839 --> 00:00:08.308
+Compare real incidents with exercises before downloading
+the executive PDF.
+
+00:00:08.704 --> 00:00:15.560
+The shared responsibility matrix identifies who handles
+triage, response approval and customer notification.
+
+00:00:15.748 --> 00:00:17.575
+Check the version before sharing it.
+
+00:00:17.971 --> 00:00:20.110
+Administrators can review retention.
+
+00:00:20.298 --> 00:00:23.856
+The countdown starts with the last activity on a resolved
+case.
+
+00:00:24.044 --> 00:00:26.285
+Check for preservation requirements first.
+
+00:00:26.681 --> 00:00:31.426
+Open the case to download its internal timeline or preview
+an evidence draft.
+
+00:00:31.613 --> 00:00:34.190
+Administrators can also place a legal hold.
+
+00:00:34.586 --> 00:00:37.198
+Check which published updates the draft includes.
+
+00:00:37.385 --> 00:00:42.982
+Exclude any unnecessary details before saving the reviewed
+draft to the evidence library.

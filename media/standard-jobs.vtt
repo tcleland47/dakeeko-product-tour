@@ -1,27 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:04.184
+For selected tenants, open Bulk operations and Standard
+jobs.
 
-00:00:02.400 --> 00:00:04.799
-Select Operations.
+00:00:04.371 --> 00:00:08.443
+Choose Create shared mailbox and review each address
+before confirming.
 
-00:00:04.800 --> 00:00:07.199
-Select Standard jobs.
+00:00:08.839 --> 00:00:12.665
+For one linked client, open Devices and Users, then Users.
 
+00:00:12.852 --> 00:00:15.890
+Choose Create user or Shared mailbox when available.
 
-00:00:07.400 --> 00:00:10.643
-Select the intended clients and open Standard jobs.
+00:00:16.286 --> 00:00:20.247
+To review an offboarding, select the person and verify
+their sign-in.
 
-00:00:10.797 --> 00:00:16.536
-Choose the job, such as creating a shared mailbox, and enter the
-specific values for each tenant.
-
-00:00:16.690 --> 00:00:20.508
-Review the target domains, names and addresses before confirming.
-
-00:00:20.662 --> 00:00:24.033
-Open History and inspect the individual tenant results.
-
-00:00:24.187 --> 00:00:27.345
-Investigate a partial result before repeating a write.
+00:00:20.435 --> 00:00:23.352
+Choose Offboard user to open the task for review.

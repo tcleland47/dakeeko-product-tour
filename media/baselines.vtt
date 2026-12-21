@@ -1,13 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.762
-Click Create Baseline from Microsoft Intune as your primary action, or open
-the Import and Export menu for JSON files and policy folders.
+00:00:00.250 --> 00:00:05.206
+In Microsoft 365, open Policies, then Baselines and drift.
 
-00:00:10.212 --> 00:00:19.705
-Verify imported settings using the plain-English summary chips. Raw JSON
-stays neatly collapsed unless you need to edit keys directly.
+00:00:05.394 --> 00:00:11.256
+Open the Import / Export menu and choose a baseline file
+or a Microsoft policy folder.
 
-00:00:20.155 --> 00:00:28.628
-Promote the new version with Approve and Activate Baseline, then run Compare
-Against Live Microsoft Intune to verify policy coverage.
+00:00:11.652 --> 00:00:15.215
+Check the draft’s name, effective date, and comparable
+settings.
+
+00:00:15.402 --> 00:00:18.249
+For this client, Session Lock should be fifteen minutes.
+
+00:00:18.645 --> 00:00:20.896
+Save a draft while you review the settings.
+
+00:00:21.083 --> 00:00:24.946
+When the version is approved, select Approve and Activate
+Baseline.
+
+00:00:25.342 --> 00:00:28.200
+Look for Approved and Active on the correct version.
+
+00:00:28.387 --> 00:00:30.602
+That makes it the reference for comparisons.
+
+00:00:30.790 --> 00:00:32.458
+It does not deploy a policy.

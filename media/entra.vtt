@@ -1,25 +1,28 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.399
-Select Microsoft 365.
+00:00:00.250 --> 00:00:04.922
+In Microsoft 365, open Policies, then Intune policies.
 
-00:00:02.400 --> 00:00:04.799
-Select Intune policies.
+00:00:05.109 --> 00:00:09.194
+Confirm which workspace or selected tenants the change
+will affect.
 
+00:00:09.590 --> 00:00:16.903
+Choose Manage Windows device compliance to compare
+existing antivirus rules before you prepare a pilot
+policy.
 
-00:00:05.000 --> 00:00:09.480
-Choose the Entra access or Windows compliance pilot offered for the
-workspace.
+00:00:17.299 --> 00:00:18.987
+Choose the pilot device group.
 
-00:00:09.634 --> 00:00:14.114
-Read the prerequisites, supported settings and consent status for that
-cloud.
+00:00:19.174 --> 00:00:23.743
+Creating the rule leaves it unassigned, so you can verify
+it before assigning it.
 
-00:00:14.268 --> 00:00:16.658
-Identify the pilot group and exclusions.
+00:00:24.139 --> 00:00:28.544
+For Conditional Access, choose Create or manage Entra
+access policies.
 
-00:00:16.812 --> 00:00:20.801
-Inspect the proposed access impact and assignment before approval.
-
-00:00:20.955 --> 00:00:24.817
-Verify the recorded result against the same tenant and policy.
+00:00:28.732 --> 00:00:32.318
+Start in report-only mode and review the excluded
+accounts.

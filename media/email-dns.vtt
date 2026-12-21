@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.335
+Confirm the client workspace in Devices and Users.
+
+00:00:03.522 --> 00:00:08.355
+Select Email DNS check to inspect the domain’s public
+email records.
+
+00:00:08.751 --> 00:00:10.121
+Enter the client’s domain.
+
+00:00:10.308 --> 00:00:14.647
+If you know the signing selector, include it here, then
+select Check DNS.
+
+00:00:15.043 --> 00:00:16.382
+Review the three results.
+
+00:00:16.570 --> 00:00:22.777
+Here, the domain monitors authentication failures but does
+not quarantine or reject messages.
+
+00:00:23.172 --> 00:00:29.323
+Select Save DNS proof to Evidence Library to keep a dated
+snapshot for this workspace.
