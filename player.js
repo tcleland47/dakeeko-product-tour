@@ -29,7 +29,7 @@
     let count = 0;
     for (const chapter of chapters) {
       const list = chapter.features.filter(f => {
-        const haystack = [chapter.title, f.title, f.path, ...f.steps].join(' ').toLowerCase();
+        const haystack = [chapter.title, f.title, f.path, f.note || '', ...f.steps].join(' ').toLowerCase();
         return query.every(word => haystack.includes(word));
       });
       if (!list.length) continue;
@@ -69,6 +69,8 @@
     byId('open-video').href = byId('download').href;
     recovery.hidden = !mobile.matches;
     retryButton.hidden = true;
+    const note = byId('lesson-note');
+    if (note) { note.textContent = f.note || ''; note.hidden = !f.note; }
     byId('steps').replaceChildren(...f.steps.map(step => {const li=document.createElement('li');li.textContent=step;return li;}));
     byId('previous').disabled = index === 0; byId('next').disabled = index === lessons.length-1;
     byId('watch-all').textContent = continuous ? 'Stop full tour' : 'Watch the full tour';

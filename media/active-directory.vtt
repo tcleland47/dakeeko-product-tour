@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.321
+In Devices and Users, open Active Directory.
+
+00:00:03.508 --> 00:00:09.876
+Confirm the client, then pair the signed Windows connector
+with a single delegated organizational unit.
+
+00:00:10.272 --> 00:00:11.637
+Start with read access.
+
+00:00:11.824 --> 00:00:17.868
+After the first sync, review the domain, the last contact
+time, and any locked or inactive accounts.
+
+00:00:18.264 --> 00:00:22.261
+In Sync settings, enable only the writes you have
+delegated locally.
+
+00:00:22.449 --> 00:00:27.098
+For hybrid users, select verification with the connected
+Microsoft tenant.
+
+00:00:27.493 --> 00:00:30.978
+Use Templates to plan onboarding or offboarding for this
+client.
+
+00:00:31.166 --> 00:00:35.862
+Create new users disabled, then review each group and
+activation separately.

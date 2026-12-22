@@ -67,7 +67,7 @@
           "route": "guide",
           "steps": [
             "On the homepage, select Try interactive demo. No signup or trial is required.",
-            "The MSP walkthrough opens with fictional clients. Close the walkthrough to explore the full demo, or exit to clear your session.",
+            "The MSP walkthrough opens with fictional clients. Close the walkthrough to explore the full demo, or exit to clear your session. We keep statistics on views and actions for 90 days, excluding typed details.",
             "In Help, open the full application demo and select MSP walkthrough. Choose a fictional client or connect the sample tenant.",
             "In Baselines, name your standard, choose Windows settings and select clients. Compare them before creating any policies.",
             "Review the comparison. Create only the missing policies, then approve the pilot separately for each client.",
@@ -85,6 +85,32 @@
       "id": "scope",
       "title": "Inventory and assessment boundary",
       "features": [
+        {
+          "id": "active-directory",
+          "note": "For pilot Group Policy, inspect the organizational unit for inherited policies. If it already inherits the same policy, Dakeeko blocks a duplicate direct link. Review the parent link in Group Policy Management.",
+          "title": "Connect a client’s Active Directory",
+          "route": "assets",
+          "path": "Devices & Users → Active Directory",
+          "steps": [
+            "In Devices and Users, open Active Directory. Confirm the client, then pair the signed Windows connector with a single delegated organizational unit.",
+            "Start with read access. After the first sync, review the domain, the last contact time, and any locked or inactive accounts.",
+            "In Sync settings, enable only the writes you have delegated locally. For hybrid users, select verification with the connected Microsoft tenant.",
+            "Use Templates to plan onboarding or offboarding for this client. Create new users disabled, then review each group and activation separately."
+          ]
+        },
+        {
+          "id": "directory-approval",
+          "title": "Review and verify a directory change",
+          "route": "assets",
+          "path": "Devices & Users → Active Directory → Activity & evidence",
+          "steps": [
+            "In this example, Alex is locked out. Select Inspect and verify the person’s identity before continuing.",
+            "Confirm the sign-in address and memberships. Choose Unlock account.",
+            "Record the ticket number. If the work needs a maintenance window, choose a start time, then select Review change.",
+            "Compare the current and proposed states. An administrator must approve this request. Enabling an account or changing a policy requires a second person.",
+            "Refresh Activity and evidence. A fresh directory sync confirms the unlock. Open the receipt to check the result. Control decisions stay with the assessor."
+          ]
+        },
         {
           "id": "assets",
           "title": "Build and reconcile the asset inventory",
@@ -458,7 +484,8 @@
           "steps": [
             "Open Connections in the intended workspace. Choose Commercial or GCC High to match the client’s actual Microsoft tenant.",
             "Open Setup Guide and check prerequisites. Have an authorized tenant administrator use Connect Microsoft 365, or send the GCC High consent request when available.",
-            "After consent, verify the returned tenant and cloud. Select Sync, then review coverage before relying on the results."
+            "After consent, verify the returned tenant and cloud. Select Sync.",
+            "In Microsoft 365, open Sync history and expand Service coverage to see which checks finished and what needs review. MFA registration counts enabled accounts separately from policy enforcement. Missing role schedules and unknown Intune compliance stay unknown."
           ]
         },
         {
@@ -942,7 +969,7 @@
           "route": "reports/executive-summary",
           "path": "Reports → Executive Summary / Gap Assessment",
           "steps": [
-            "Open Reports → Executive Summary and select Preview Report for a one-page leadership view.",
+            "Check client branding on the exported cover. Open Reports → Executive Summary and select Preview Report for a one-page leadership view.",
             "Check the organization, report date, score, open POA&Ms and timeline. Use Download PDF to share the leadership view.",
             "For remediation detail, open Gap Assessment. Choose Executive summary, Assessed gaps only, or Full 110 controls before selecting Export PDF."
           ]
@@ -1078,11 +1105,13 @@
         },
         {
           "id": "admin",
+          "note": "In Admin, expand Interactive demo to review visits and actions. Filter by Public website or In-app Help and choose a period. For a client sync, open Workspaces, select the workspace and choose Microsoft sync to review service results.",
           "title": "Check a billing owner and review custom pricing",
           "route": "admin",
           "path": "Admin → Account Directory → Custom Pricing",
           "steps": [
             "Platform administrators can open Account Directory and select an account. Check the billing owner, role, and workspace before making changes.",
+            "In Account Directory → Users, start with Current users or choose Archived or All users. Search by email and export just the matching rows with Export Users CSV. Use Accounts → Organize to archive or restore an account without changing access or billing.",
             "For an eligible direct account, select Custom Pricing. Verify the owner’s email before entering an approved first-year offer.",
             "Enter the approved monthly rate and check the annual equivalent. The first-year offer applies to the first framework in the primary workspace. Additional client workspaces keep their regular rates.",
             "Review the regular rate and any additional workspace charges. Saving makes the offer available at checkout without starting paid service."

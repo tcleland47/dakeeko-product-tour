@@ -7,10 +7,10 @@
   <meta name="description" content="Browse Dakeeko’s captioned product tour by workflow and framework. Find a task, watch it, and open the same section in your workspace.">
   <title>Dakeeko Product Tour</title>
   <link rel="stylesheet" href="tour.css?v=32fd7fd2a010f1d5">
-  <script defer src="catalog.js?v=20261221-guest"></script>
-  <script defer src="media-revisions.js?v=20261221-guest"></script>
-  <script defer src="offline-captions.js?v=20261221-guest"></script>
-  <script defer src="player.js?v=20261221-guest"></script>
+  <script defer src="catalog.js?v=20261221-ad-sync"></script>
+  <script defer src="media-revisions.js?v=20261221-ad-sync"></script>
+  <script defer src="offline-captions.js?v=20261221-ad-sync"></script>
+  <script defer src="player.js?v=20261221-ad-sync"></script>
 </head>
 <body>
   <a class="skip" href="#lesson-content">Skip to lesson</a>
@@ -30,7 +30,7 @@
         <a id="open-video">Open video directly</a>
       </div>
       <div class="playback"><button class="primary" type="button" id="watch-all">Watch the full tour</button><button type="button" id="previous">← Previous</button><button type="button" id="next">Next →</button></div>
-      <section class="instructions"><h2>Follow along</h2><ol id="steps"></ol></section>
+      <section class="instructions"><h2>Follow along</h2><ol id="steps"></ol><p id="lesson-note" hidden></p></section>
       <div class="actions"><a id="open-feature" class="primary" href="/">Open in Dakeeko ↗</a><button id="copy-link" type="button">Copy lesson link</button><a id="download" download>Download video</a></div>
       <p id="link-status" role="status"></p>
     </article>
